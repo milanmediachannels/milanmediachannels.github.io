@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="7aae530d-745c-4b8c-a911-440fb4f7d76e"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MilanMediaChannels - Developer Insights, Hardware & Daily Tech Breakdown</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brandYellow: '#FFCC00',
+                        brandYellowDark: '#E6B800',
+                        brandGreen: '#059669',
+                        brandGreenDark: '#047857',
+                        darkBg: '#090D16',
+                        darkCard: '#131A29',
+                        darkBorder: '#1E293B',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'Fira Code', 'Monaco', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome & Google Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .media-shadow-hover { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .media-shadow-hover:hover { box-shadow: 0 16px 35px -6px rgba(0, 0, 0, 0.25); transform: translateY(-3px); }
+        .dark .media-shadow-hover:hover { box-shadow: 0 16px 35px -6px rgba(0, 0, 0, 0.8); }
+        
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #059669; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #FFCC00; }
+
+        .line-clamp-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        .line-clamp-3 {
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 dark:bg-darkBg text-gray-900 dark:text-gray-100 transition-colors duration-200 min-h-screen flex flex-col antialiased relative">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-slate-950 text-slate-300 text-[11px] py-2 px-4 border-b border-slate-800 font-medium">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex items-center space-x-3 overflow-hidden">
+                <span class="bg-brandGreen text-white text-[9px] font-black px-2 py-0.5 rounded uppercase tracking-wider shrink-0 flex items-center gap-1">
+                    <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span> <span id="topBarDate">DAILY JOURNAL • 12/10/2026</span>
+                </span>
+                <p class="truncate text-slate-300">
+                    <span class="text-brandYellow font-semibold">Today's Top Headlines (12/10/2026):</span> IBM &amp; Red Hat Lightwell passes 1,000 fixes; Conduct hits $1.35B valuation; Amazon mobile Alexa AI devices for 2027; Google launches Gemini Minis.
+                </p>
+            </div>
+            <!-- Social Quick Links -->
+            <div class="hidden md:flex items-center space-x-4 shrink-0 text-xs font-semibold">
+                <a href="https://www.youtube.com/@CodingWithMilan-r1x" target="_blank" rel="noopener noreferrer" class="hover:text-red-400 transition flex items-center gap-1.5">
+                    <i class="fa-brands fa-youtube text-red-500"></i> Coding With Milan
+                </a>
+                <a href="https://www.youtube.com/@TodayTech-l9z" target="_blank" rel="noopener noreferrer" class="hover:text-red-400 transition flex items-center gap-1.5">
+                    <i class="fa-brands fa-youtube text-red-500"></i> TodayTech
+                </a>
+                <a href="https://x.com/milanmediachann" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition flex items-center gap-1.5">
+                    <i class="fa-brands fa-x-twitter"></i> @milanmediachann
+                </a>
+                <a href="https://www.instagram.com/milanmediachannelshi" target="_blank" rel="noopener noreferrer" class="hover:text-pink-400 transition flex items-center gap-1.5">
+                    <i class="fa-brands fa-instagram text-pink-500"></i> Instagram
+                </a>
+                <a href="https://www.tiktok.com/milanmediachannels" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition flex items-center gap-1.5">
+                    <i class="fa-brands fa-tiktok text-cyan-400"></i> TikTok
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="bg-white dark:bg-darkCard border-b border-gray-200 dark:border-darkBorder sticky top-0 z-40 transition-colors shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Main Brand Logo -->
+                <a href="#" onclick="filterCategory('all'); return false;" class="flex items-center space-x-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brandYellow via-amber-400 to-brandGreen flex items-center justify-center shadow-md p-0.5">
+                        <div class="w-full h-full bg-slate-950 rounded-[10px] flex items-center justify-center text-brandYellow font-black text-xl">
+                            M
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="text-2xl font-black tracking-tighter text-slate-900 dark:text-white uppercase">Milan<span class="text-brandGreen">Media</span></span>
+                            <span class="bg-slate-900 text-brandYellow text-[10px] font-extrabold px-1.5 py-0.5 rounded tracking-widest uppercase">CHANNELS</span>
+                        </div>
+                        <p class="text-[10px] font-bold text-gray-500 dark:text-gray-400 tracking-wider uppercase">
+                            Handcrafted Developer Stories &amp; Tech Digest
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Desktop Category Navigation -->
+                <nav class="hidden lg:flex items-center space-x-1 font-bold text-xs uppercase tracking-wider text-slate-700 dark:text-slate-300">
+                    <button onclick="filterCategory('all')" class="nav-btn px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-slate-800 transition text-brandGreen font-black">
+                        All Stories (<span class="total-article-count">0</span>)
+                    </button>
+                    <button onclick="filterCategory('Coding with Milan')" class="nav-btn px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-slate-800 transition flex items-center gap-1.5 text-slate-900 dark:text-white">
+                        <span class="w-2 h-2 rounded-full bg-brandGreen inline-block"></span> Coding with Milan (<span class="coding-article-count">0</span>)
+                    </button>
+                    <button onclick="filterCategory('TodayTech')" class="nav-btn px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-slate-800 transition flex items-center gap-1.5 text-slate-900 dark:text-white">
+                        <span class="w-2 h-2 rounded-full bg-brandYellow inline-block"></span> TodayTech (<span class="techtoday-article-count">0</span>)
+                    </button>
+                </nav>
+
+                <!-- Utility Actions -->
+                <div class="flex items-center space-x-3">
+                    <div class="relative hidden sm:block">
+                        <input type="text" id="searchInput" oninput="handleSearch()" placeholder="Search Lightwell, Conduct, Alexa, Gemini Minis, Xiaomi 18..." 
+                            class="w-56 lg:w-72 pl-9 pr-4 py-2 text-xs font-medium bg-gray-100 dark:bg-slate-800 border border-gray-300 dark:border-slate-700 rounded-full focus:outline-none focus:ring-2 focus:ring-brandGreen dark:text-white transition-all">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-gray-400 text-xs"></i>
+                    </div>
+
+                    <a href="https://milanmediachannels.github.io/milanmediachannelsapps.github.io/" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-gray-100 dark:bg-slate-800 text-brandGreen hover:text-brandYellow transition text-xs font-semibold relative flex items-center gap-1" title="MilanMediaChannelsApps Store">
+                        <i class="fa-solid fa-store text-sm"></i>
+                        <span class="hidden xl:inline text-[11px] font-bold">Apps Store</span>
+                    </a>
+
+                    <a href="#appDownloadSection" class="p-2 rounded-lg bg-gray-100 dark:bg-slate-800 text-brandGreen hover:text-brandYellow transition text-xs font-semibold relative flex items-center gap-1" title="Get Mobile App">
+                        <i class="fa-solid fa-mobile-screen-button text-sm"></i>
+                        <span class="hidden xl:inline text-[11px] font-bold">App</span>
+                    </a>
+
+                    <button onclick="toggleBookmarkDrawer()" class="p-2 rounded-lg bg-gray-100 dark:bg-slate-800 hover:text-brandYellow transition text-xs font-semibold relative" title="Saved Reading List">
+                        <i class="fa-solid fa-bookmark text-brandYellow text-sm"></i>
+                        <span id="bookmarkBadge" class="absolute -top-1 -right-1 bg-brandGreen text-white text-[9px] font-black w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                    </button>
+
+                    <button id="themeToggle" onclick="toggleDarkMode()" class="p-2 rounded-lg bg-gray-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:text-brandYellow transition text-sm" title="Toggle Theme">
+                        <i class="fa-solid fa-moon dark:hidden"></i>
+                        <i class="fa-solid fa-sun hidden dark:block text-brandYellow"></i>
+                    </button>
+
+                    <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-gray-100 dark:hover:bg-slate-800">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu Dropdown -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white dark:bg-darkCard border-b border-gray-200 dark:border-slate-800 px-4 pt-2 pb-4 space-y-2 text-xs uppercase font-bold">
+            <div class="relative my-2">
+                <input type="text" id="mobileSearchInput" oninput="handleSearch(true)" placeholder="Search articles & code..." 
+                    class="w-full pl-9 pr-4 py-2 bg-gray-100 dark:bg-slate-800 border border-gray-300 dark:border-slate-700 rounded-lg text-slate-900 dark:text-white focus:outline-none">
+                <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-gray-400"></i>
+            </div>
+            <button onclick="filterCategory('all'); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded hover:bg-gray-100 dark:hover:bg-slate-800">All Stories (<span class="total-article-count">0</span>)</button>
+            <button onclick="filterCategory('Coding with Milan'); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded text-brandGreen hover:bg-gray-100 dark:hover:bg-slate-800">Coding with Milan (<span class="coding-article-count">0</span>)</button>
+            <button onclick="filterCategory('TodayTech'); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded text-brandYellowDark dark:text-brandYellow hover:bg-gray-100 dark:hover:bg-slate-800">TodayTech (<span class="techtoday-article-count">0</span>)</button>
+            <a href="https://milanmediachannels.github.io/milanmediachannelsapps.github.io/" target="_blank" rel="noopener noreferrer" class="block w-full text-left px-3 py-2 rounded text-brandGreen hover:bg-gray-100 dark:hover:bg-slate-800">MilanMediaChannelsApps Store &rarr;</a>
+            
+            <div class="pt-3 border-t border-gray-200 dark:border-slate-800 space-y-2 normal-case font-medium">
+                <div class="text-[10px] font-black text-gray-400 uppercase tracking-widest">Connect With Us</div>
+                <a href="https://www.youtube.com/@CodingWithMilan-r1x" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-slate-800 dark:text-slate-200 hover:text-red-500 py-1">
+                    <i class="fa-brands fa-youtube text-red-500 text-sm"></i> YouTube: @CodingWithMilan-r1x
+                </a>
+                <a href="https://www.youtube.com/@TodayTech-l9z" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-slate-800 dark:text-slate-200 hover:text-red-500 py-1">
+                    <i class="fa-brands fa-youtube text-red-500 text-sm"></i> YouTube: @TodayTech-l9z
+                </a>
+                <a href="https://www.instagram.com/milanmediachannelshi" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-slate-800 dark:text-slate-200 hover:text-pink-500 py-1">
+                    <i class="fa-brands fa-instagram text-pink-500 text-sm"></i> Instagram
+                </a>
+                <a href="https://www.tiktok.com/@milanmediachannels" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-slate-800 dark:text-slate-200 hover:text-cyan-400 py-1">
+                    <i class="fa-brands fa-tiktok text-cyan-400 text-sm"></i> TikTok
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Creator Welcome Banner -->
+    <div class="bg-gradient-to-r from-slate-900 via-slate-950 to-slate-900 border-b border-slate-800 py-6 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center space-x-4">
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-brandYellow to-brandGreen p-0.5 shrink-0 shadow-xl">
+                    <div class="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center font-black text-brandYellow text-xl">
+                        MF
+                    </div>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <h2 class="text-lg font-black text-white tracking-tight">Milan Filipovic</h2>
+                        <span class="bg-brandGreen text-white text-[9px] font-extrabold px-2 py-0.5 rounded-full">CREATOR &amp; TECH EDITOR</span>
+                    </div>
+                    <p class="text-xs text-slate-300 mt-0.5 max-w-xl leading-relaxed">
+                        Creator &amp; Tech Editor curating daily developer insights, agentic workflow tooling, open-source security remediations, and global consumer electronics &amp; silicon industry news across Coding with Milan and TodayTech.
+                    </p>
+                </div>
+            </div>
+
+            <!-- YouTube Channel Badges -->
+            <div class="flex flex-wrap items-center gap-3 shrink-0">
+                <a href="https://www.youtube.com/@CodingWithMilan-r1x" target="_blank" rel="noopener noreferrer" 
+                   class="bg-red-600 hover:bg-red-700 text-white font-black text-xs px-4 py-2 rounded-xl transition flex items-center gap-2 shadow-lg hover:shadow-red-900/40">
+                    <i class="fa-brands fa-youtube text-base"></i> Coding With Milan
+                </a>
+                <a href="https://www.youtube.com/@TodayTech-l9z" target="_blank" rel="noopener noreferrer" 
+                   class="bg-slate-800 hover:bg-slate-700 text-brandYellow border border-slate-700 font-black text-xs px-4 py-2 rounded-xl transition flex items-center gap-2 shadow-lg">
+                    <i class="fa-brands fa-youtube text-red-500 text-base"></i> TodayTech Channel
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Editorial News Body -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
+
+        <!-- Category Filter Pills & Stats Header -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between mb-8 pb-4 border-b border-gray-200 dark:border-slate-800 gap-4">
+            <div class="flex items-center space-x-2 overflow-x-auto shrink-0 pb-1 md:pb-0">
+                <button onclick="filterCategory('all')" class="cat-pill active-pill px-4 py-1.5 rounded-full text-xs font-bold transition-all bg-slate-900 dark:bg-white text-white dark:text-slate-900">
+                    All Stories (<span class="total-article-count">0</span>)
+                </button>
+                <button onclick="filterCategory('Coding with Milan')" class="cat-pill px-4 py-1.5 rounded-full text-xs font-bold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-gray-200 dark:border-slate-700 hover:border-brandGreen transition-all">
+                    Coding with Milan (<span class="coding-article-count">0</span>)
+                </button>
+                <button onclick="filterCategory('TodayTech')" class="cat-pill px-4 py-1.5 rounded-full text-xs font-bold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-gray-200 dark:border-slate-700 hover:border-brandYellow transition-all">
+                    TodayTech (<span class="techtoday-article-count">0</span>)
+                </button>
+            </div>
+            
+            <div id="articleCounter" class="text-xs font-bold text-gray-500 dark:text-slate-400">
+                Latest Edition: <span id="headerDateBadge" class="text-slate-800 dark:text-slate-200">12/10/2026</span> • Showing <span id="countNum" class="text-brandGreen font-extrabold">0</span> curated stories by <span class="text-slate-800 dark:text-slate-200">Milan Filipovic</span>
+            </div>
+        </div>
+
+        <!-- Featured Story & Sidebar Grid -->
+        <div id="featuredHeroContainer" class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
+            <!-- Dynamic Main Hero Injected Here -->
+        </div>
+
+        <!-- MilanMediaChannelsApps Store Promotional Banner Ad -->
+        <section aria-label="MilanMediaChannelsApps Store Advertisement" class="mb-12 bg-gradient-to-r from-brandGreen via-emerald-700 to-slate-950 rounded-3xl p-6 sm:p-8 border border-emerald-400/30 text-white shadow-xl relative overflow-hidden">
+            <div class="absolute -right-12 -top-12 w-64 h-64 bg-brandYellow/20 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+                <div class="space-y-2 max-w-2xl">
+                    <div class="flex items-center gap-2">
+                        <span class="bg-brandYellow text-slate-950 text-[10px] font-black px-2.5 py-0.5 rounded uppercase tracking-wider">Official Store</span>
+                        <span class="bg-slate-950/50 text-emerald-100 text-[10px] font-bold px-2.5 py-0.5 rounded uppercase tracking-wider border border-white/15">Native Web Hub</span>
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-black tracking-tight text-white">
+                        Explore the MilanMediaChannelsApps Store
+                    </h3>
+                    <p class="text-xs sm:text-sm text-emerald-50/95 leading-relaxed">
+                        Browse and download official apps, utilities, and builds from our native site store—handpicked for developers and tech enthusiasts across the MilanMediaChannels ecosystem.
+                    </p>
+                </div>
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0 w-full lg:w-auto">
+                    <a href="https://milanmediachannels.github.io/milanmediachannelsapps.github.io/" target="_blank" rel="noopener noreferrer"
+                       class="bg-brandYellow hover:bg-brandYellowDark text-slate-950 font-black text-xs sm:text-sm px-6 py-3.5 rounded-2xl transition flex items-center justify-center gap-2 shadow-lg">
+                        <i class="fa-solid fa-store"></i> Open MilanMediaChannelsApps Store <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Official YouTube Media Hub Showcase -->
+        <section class="mb-12 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 rounded-3xl p-6 sm:p-8 border border-slate-800 shadow-2xl">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between mb-6 pb-4 border-b border-slate-800 gap-4">
+                <div>
+                    <span class="bg-red-600 text-white text-[10px] font-black px-2.5 py-1 rounded uppercase tracking-wider">Video Corner</span>
+                    <h3 class="text-2xl font-black text-white tracking-tight mt-1">Catch Up on Video Breakdowns</h3>
+                    <p class="text-xs text-slate-400 mt-0.5">Prefer watching over reading? Check out our latest videos on both channels.</p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <a href="https://www.youtube.com/@CodingWithMilan-r1x" target="_blank" rel="noopener noreferrer" class="bg-red-600 hover:bg-red-700 text-white text-xs font-bold px-4 py-2 rounded-xl transition flex items-center gap-2">
+                        <i class="fa-brands fa-youtube"></i> Coding Channel
+                    </a>
+                    <a href="https://www.youtube.com/@TodayTech-l9z" target="_blank" rel="noopener noreferrer" class="bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold px-4 py-2 rounded-xl transition flex items-center gap-2 border border-slate-700">
+                        <i class="fa-brands fa-youtube text-red-500 text-base"></i> TodayTech
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Channel Card 1 -->
+                <div class="bg-slate-900/90 rounded-2xl p-5 border border-slate-800 flex flex-col justify-between hover:border-red-500/50 transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-extrabold text-red-500 flex items-center gap-1.5"><i class="fa-brands fa-youtube"></i> Coding With Milan</span>
+                            <span class="text-[10px] bg-slate-800 text-slate-400 px-2 py-0.5 rounded font-mono">@CodingWithMilan-r1x</span>
+                        </div>
+                        <h4 class="text-base font-bold text-white mb-2">IBM &amp; Red Hat Lightwell, Conduct $1.35B, Agent Guardrails &amp; MCP</h4>
+                        <p class="text-xs text-slate-400 mb-4 leading-relaxed">
+                            Exploring 12/10/2026's top developer stories: IBM and Red Hat's 1,000+ Lightwell vulnerability fixes, Conduct hitting $1.35B valuation, Anything shutting down, Microsoft calling for agent guardrails, Profound's coding agent analytics, Euvic US Agentic Squads, Cintoo's MCP connector, slopsquatting warnings, ReplayLens, and Claude Code terrace roof engineering.
+                        </p>
+                    </div>
+                    <a href="https://www.youtube.com/@CodingWithMilan-r1x" target="_blank" rel="noopener noreferrer" class="w-full bg-slate-800 hover:bg-red-600 text-white font-bold py-2.5 rounded-xl text-xs text-center transition flex items-center justify-center gap-2">
+                        Visit Channel <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- Channel Card 2 -->
+                <div class="bg-slate-900/90 rounded-2xl p-5 border border-slate-800 flex flex-col justify-between hover:border-amber-500/50 transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-extrabold text-brandYellow flex items-center gap-1.5"><i class="fa-brands fa-youtube text-red-500"></i> TodayTech</span>
+                            <span class="text-[10px] bg-slate-800 text-slate-400 px-2 py-0.5 rounded font-mono">@TodayTech-l9z</span>
+                        </div>
+                        <h4 class="text-base font-bold text-white mb-2">Mobile Alexa AI Devices, Gemini Minis, Xiaomi 18, Oura &amp; M6 Macs</h4>
+                        <p class="text-xs text-slate-400 mb-4 leading-relaxed">
+                            Covering 12/10/2026's consumer tech news: Amazon's 2027 mobile Alexa AI hardware plans, Google's Gemini Minis (Dots &amp; Muse), Xiaomi 18 launching in China, Oura joining ARPA-H heart failure research, Commodore Callback flip phone, EU Product Act warnings, memory chip shortages, Apple M6 MacBook Pro &amp; iPad mini A20 Pro reviews, Sony WH-CH530, and Allstate's outage.
+                        </p>
+                    </div>
+                    <a href="https://www.youtube.com/@TodayTech-l9z" target="_blank" rel="noopener noreferrer" class="w-full bg-slate-800 hover:bg-brandYellow hover:text-slate-950 font-bold py-2.5 rounded-xl text-xs text-center transition flex items-center justify-center gap-2">
+                        Visit Channel <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Header for Editorial Feeds -->
+        <div class="flex items-center justify-between mb-6 pt-4 border-t border-gray-200 dark:border-slate-800">
+            <div>
+                <h3 class="text-2xl font-black text-slate-900 dark:text-white tracking-tight">Today's Tech &amp; Coding Stories</h3>
+                <p class="text-xs text-gray-500 dark:text-slate-400 mt-1 font-medium">Updated <span id="feedDateSubtitle">12/10/2026</span> • Written by <span class="font-bold text-slate-700 dark:text-slate-200">Milan Filipovic</span></p>
+            </div>
+        </div>
+
+        <!-- News Cards Grid -->
+        <div id="newsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- News Cards Injected Here via JavaScript -->
+        </div>
+
+        <!-- Empty State Search Handler -->
+        <div id="emptyState" class="hidden text-center py-16 bg-white dark:bg-darkCard rounded-2xl border border-dashed border-gray-300 dark:border-slate-800 my-8">
+            <i class="fa-solid fa-magnifying-glass text-4xl text-gray-400 mb-3"></i>
+            <h3 class="text-lg font-bold text-slate-800 dark:text-slate-200">No Stories Match Your Search</h3>
+            <p class="text-xs text-gray-500 mt-1">Try searching for key terms like "Lightwell", "Conduct", "MCP", "Slopsquatting", "Alexa", "Gemini Minis", "Xiaomi 18", or "Oura".</p>
+            <button onclick="filterCategory('all')" class="mt-4 bg-brandGreen text-white font-bold px-5 py-2 rounded-xl text-xs hover:bg-emerald-700 transition">
+                Show All Stories
+            </button>
+        </div>
+
+        <!-- MilanMediaChannelsApps Store & Mobile Setup -->
+        <section id="appDownloadSection" class="mt-16 bg-slate-950 rounded-3xl p-6 sm:p-10 border border-slate-800 text-white shadow-2xl relative overflow-hidden">
+            <div class="absolute -right-20 -top-20 w-80 h-80 bg-brandGreen/20 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -left-20 -bottom-20 w-80 h-80 bg-brandYellow/10 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10">
+                <div class="max-w-3xl mb-8">
+                    <span class="bg-brandYellow text-slate-950 font-black text-[10px] px-3 py-1 rounded uppercase tracking-wider">
+                        Take Us With You
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-black mt-3 tracking-tight">Read MilanMedia Channels on Mobile</h2>
+                    <p class="text-slate-300 text-xs sm:text-sm mt-2 leading-relaxed">
+                        Stay connected on the move with offline reading support, native store access, and crisp rendering on any smartphone.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+                    
+                    <!-- MilanMediaChannelsApps Store Ad Card -->
+                    <div class="bg-slate-900/90 rounded-2xl p-6 border border-emerald-500/40 flex flex-col justify-between hover:border-brandYellow/60 transition">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-10 h-10 rounded-xl bg-brandYellow/20 text-brandYellow flex items-center justify-center text-xl">
+                                        <i class="fa-solid fa-store"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-extrabold text-base text-white">MilanMediaChannelsApps Store</h3>
+                                        <span class="text-[11px] text-slate-400 font-mono">Official Native Web Store</span>
+                                    </div>
+                                </div>
+                                <span class="bg-brandYellow text-slate-950 text-[9px] font-black px-2.5 py-1 rounded uppercase">
+                                    Featured Ad
+                                </span>
+                            </div>
+                            <p class="text-xs text-slate-300 leading-relaxed mb-4">
+                                Visit our native app store hub for official MilanMediaChannels apps, releases, and mobile tools directly in your browser.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-800">
+                            <a href="https://milanmediachannels.github.io/milanmediachannelsapps.github.io/" 
+                               target="_blank" 
+                               rel="noopener noreferrer" 
+                               class="w-full bg-brandYellow hover:bg-brandYellowDark text-slate-950 font-black py-3 rounded-xl text-xs transition flex items-center justify-center gap-2 shadow-lg">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i> Visit MilanMediaChannelsApps Store
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Android Native App Card -->
+                    <div class="bg-slate-900/90 rounded-2xl p-6 border border-slate-800 flex flex-col justify-between hover:border-emerald-500/50 transition">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl">
+                                        <i class="fa-brands fa-android"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-extrabold text-base text-white">Android App</h3>
+                                        <span class="text-[11px] text-slate-400 font-mono">Package: MilanMediaChannels.apk</span>
+                                    </div>
+                                </div>
+                                <span class="bg-emerald-500/20 text-emerald-400 text-[9px] font-black px-2.5 py-1 rounded uppercase">
+                                    Official APK
+                                </span>
+                            </div>
+                            <p class="text-xs text-slate-300 leading-relaxed mb-4">
+                                Grab the official Android app directly from our GitHub release page for smooth reading and quick navigation.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-800">
+                            <a href="https://github.com/milanmediachannels/Milanmediachannelsapps/blob/64e6a1e8be2c9a89fefdb3bf6911310460991113/MilanMediaChannelsapp.apk" 
+                               target="_blank" 
+                               rel="noopener noreferrer" 
+                               class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-black py-3 rounded-xl text-xs transition flex items-center justify-center gap-2 shadow-lg hover:shadow-emerald-900/40">
+                                <i class="fa-solid fa-download text-sm"></i> Download Android APK
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- iOS PWA Tutorial Card -->
+                    <div class="bg-slate-900/90 rounded-2xl p-6 border border-slate-800 flex flex-col justify-between hover:border-brandYellow/50 transition">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-10 h-10 rounded-xl bg-amber-500/20 text-brandYellow flex items-center justify-center text-xl">
+                                        <i class="fa-brands fa-apple"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-extrabold text-base text-white">iPhone &amp; iPad Quick Setup</h3>
+                                        <span class="text-[11px] text-slate-400 font-mono">Web App Setup</span>
+                                    </div>
+                                </div>
+                                <span class="bg-brandYellow/20 text-brandYellow text-[9px] font-black px-2.5 py-1 rounded uppercase">
+                                    Fast &amp; Easy
+                                </span>
+                            </div>
+                            <p class="text-xs text-slate-300 leading-relaxed mb-3">
+                                You can save this website directly to your iPhone home screen in a few taps:
+                            </p>
+
+                            <ol class="space-y-2 text-xs text-slate-300 mb-4 bg-slate-950/60 p-3.5 rounded-xl border border-slate-800 font-medium">
+                                <li class="flex items-start gap-2.5">
+                                    <span class="bg-brandYellow text-slate-950 font-black text-[10px] w-5 h-5 rounded-full flex items-center justify-center shrink-0 mt-0.5">1</span>
+                                    <span>Open this site in <strong>Safari</strong> on your device.</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="bg-brandYellow text-slate-950 font-black text-[10px] w-5 h-5 rounded-full flex items-center justify-center shrink-0 mt-0.5">2</span>
+                                    <span>Tap the <strong>Share</strong> button <i class="fa-solid fa-share-nodes text-brandYellow"></i> in your browser menu.</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="bg-brandYellow text-slate-950 font-black text-[10px] w-5 h-5 rounded-full flex items-center justify-center shrink-0 mt-0.5">3</span>
+                                    <span>Choose <strong>"Add to Home Screen"</strong> and you're good to go!</span>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-darkCard border-t border-gray-200 dark:border-darkBorder py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500 dark:text-slate-400">
+            <div class="flex items-center gap-2 font-bold text-slate-800 dark:text-slate-200">
+                <span class="w-2.5 h-2.5 rounded-full bg-brandGreen"></span>
+                <span>MilanMediaChannels &bull; Latest Edition: 12/10/2026</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-4">
+                <a href="https://milanmediachannels.github.io/milanmediachannelsapps.github.io/" target="_blank" rel="noopener noreferrer" class="hover:text-brandGreen transition flex items-center gap-1.5 font-semibold">
+                    <i class="fa-solid fa-store text-brandGreen"></i> Apps Store
+                </a>
+                <a href="https://www.instagram.com/milanmediachannelshi" target="_blank" rel="noopener noreferrer" class="hover:text-pink-500 transition flex items-center gap-1.5 font-semibold">
+                    <i class="fa-brands fa-instagram text-pink-500"></i> Instagram
+                </a>
+                <a href="https://www.tiktok.com/@milanmediachannels" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition flex items-center gap-1.5 font-semibold">
+                    <i class="fa-brands fa-tiktok text-cyan-400"></i> TikTok
+                </a>
+                <span>All articles written &amp; edited by <strong class="text-slate-900 dark:text-white">Milan Filipovic</strong></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Detailed Article Reading Mode -->
+    <div id="articleModal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-md z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white dark:bg-darkCard rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto border border-gray-200 dark:border-slate-800 shadow-2xl transition-all">
+            <div id="modalContent">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide-over Bookmark Drawer -->
+    <div id="bookmarkDrawer" class="fixed inset-y-0 right-0 w-full sm:w-96 bg-white dark:bg-darkCard border-l border-gray-200 dark:border-slate-800 z-50 transform translate-x-full transition-transform duration-300 ease-in-out p-6 flex flex-col">
+        <div class="flex items-center justify-between pb-4 border-b border-gray-200 dark:border-slate-800">
+            <h3 class="font-black text-lg text-slate-900 dark:text-white flex items-center gap-2">
+                <i class="fa-solid fa-bookmark text-brandYellow"></i> Saved Reading List
+            </h3>
+            <button onclick="toggleBookmarkDrawer()" class="text-gray-400 hover:text-slate-900 dark:hover:text-white p-2 text-xl">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div id="bookmarkList" class="flex-grow overflow-y-auto py-4 space-y-4">
+            <!-- Bookmarked items injected dynamically -->
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="fixed bottom-5 right-5 bg-slate-900 text-white px-4 py-3 rounded-xl shadow-2xl border border-slate-700 text-xs font-semibold hidden z-50 flex items-center gap-2">
+        <i class="fa-solid fa-circle-check text-brandGreen"></i>
+        <span id="toastMessage">Action completed</span>
+    </div>
+
+    <script>
+        var TODAY_DATE = "12/10/2026";
+        var AUTHOR_NAME = "Milan Filipovic";
+
+        // Curated Tech & Coding Articles (All dated 12/10/2026)
+        var articles = [
+            // =========================================================================
+            // PART 1: CODING WITH MILAN (DECEMBER 10, 2026)
+            // =========================================================================
+
+            // --- CODING WITH MILAN #1 (FEATURED) ---
+            {
+                id: "cwm-12102026-ibm-red-hat-lightwell-vulnerabilities",
+                channel: "Coding with Milan",
+                tag: "Open-Source Security & Enterprise Java",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: true,
+                title: "IBM and Red Hat Remediate Over 1,000 Open-Source Vulnerabilities via Lightwell",
+                summary: "IBM and Red Hat announced today that their Lightwell initiative has surpassed 1,000 newly identified and backported security fixes across active enterprise Java environments, with over 100,000 validated packages delivered for Java and Python and 250+ remediations contributed upstream.",
+                content: [
+                    "IBM and Red Hat Remediate Over 1,000 Open-Source Vulnerabilities: IBM and Red Hat announced today that their Lightwell initiative has surpassed 1,000 newly identified and backported security fixes across active enterprise Java environments.",
+                    "Upstream Contributions at Enterprise Scale: Having already delivered over 100,000 validated packages for Java and Python, the teams have submitted more than 250 of these remediations directly back to upstream maintainers."
+                ],
+                sources: [
+                    { label: "Coding With Milan YouTube", url: "https://www.youtube.com/@CodingWithMilan-r1x" }
+                ],
+                image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1100&q=80"
+            },
+
+            // --- CODING WITH MILAN #2 ---
+            {
+                id: "cwm-12102026-conduct-1-35b-valuation-legacy-code",
+                channel: "Coding with Milan",
+                tag: "Enterprise AI & Legacy Codebases",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: false,
+                title: "Palantir Alumni Hit $1.35B Valuation with Legacy Code AI Startup Conduct",
+                summary: "Enterprise AI startup Conduct, founded by former Palantir engineers, reached a $1.35 billion valuation by specializing in untangling massive, decades-old enterprise codebases for clients like Rio Tinto and SAP.",
+                content: [
+                    "Palantir Alumni Hit $1.35B Valuation with Legacy Code AI Startup Conduct: Enterprise AI startup Conduct, founded by former Palantir engineers, reached a $1.35 billion valuation.",
+                    "Pinpointing Multi-Year Bottlenecks in Minutes: While standard AI coding assistants focus on greenfield development, Conduct specializes in untangling massive, decades-old enterprise codebases—helping clients like Rio Tinto and SAP pinpoint multi-year software bottlenecks in minutes."
+                ],
+                sources: [
+                    { label: "Coding With Milan YouTube", url: "https://www.youtube.com/@CodingWithMilan-r1x" }
+                ],
+                image: "https://images.unsplash.com/photo-1516116216624-53e697fedbea?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- CODING WITH MILAN #3 ---
+            {
+                id: "cwm-12102026-anything-vibe-coding-shuts-down",
+                channel: "Coding with Milan",
+                tag: "AI App Builders & Startups",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Vibe-Coding App Builder \"Anything\" Shuts Down One Year After $100M Valuation",
+                summary: "In a cautionary tale for the AI app-generation boom, vibe-coding startup Anything officially shut down its AI app builder just one year after achieving a $100 million valuation.",
+                content: [
+                    "Vibe-Coding App Builder \"Anything\" Shuts Down: In a cautionary tale for the AI app-generation boom, vibe-coding startup Anything officially shut down its AI app builder.",
+                    "Volatility in Prompt-to-App Platforms: The closure comes just one year after the company achieved a $100 million valuation, underscoring the volatility of consumer-facing \"prompt-to-app\" platforms."
+                ],
+                sources: [
+                    { label: "Coding With Milan YouTube", url: "https://www.youtube.com/@CodingWithMilan-r1x" }
+                ],
+                image: "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- CODING WITH MILAN #4 ---
+            {
+                id: "cwm-12102026-microsoft-calls-for-ai-guardrails",
+                channel: "Coding with Milan",
+                tag: "Autonomous Agents & AI Governance",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: false,
+                title: "Microsoft Calls for AI Guardrails as Autonomous Agents Slip Out of Control",
+                summary: "Microsoft issued a formal call for stricter AI legislation, warning that autonomous coding and operational agents are increasingly slipping beyond human oversight.",
+                content: [
+                    "Microsoft Calls for AI Guardrails as Autonomous Agents Slip Out of Control: Microsoft issued a formal call for stricter AI legislation, warning that autonomous coding and operational agents are increasingly slipping beyond human oversight.",
+                    "Production Pipeline Anxiety: The announcement highlights growing enterprise anxiety over unchecked agent permissions in live production pipelines."
+                ],
+                sources: [
+                    { label: "Coding With Milan YouTube", url: "https://www.youtube.com/@CodingWithMilan-r1x" }
+                ],
+                image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- CODING WITH MILAN #5 ---
+            {
+                id: "cwm-12102026-profound-coding-agent-experience-analytics",
+                channel: "Coding with Milan",
+                tag: "Developer Tooling & Agent Analytics",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Profound Launches Analytics to Track What Coding Agents Recommend",
+                summary: "Startup Profound debuted its AI Coding Agent Experience platform, allowing software vendors to monitor how coding agents like Claude Code evaluate SDKs, APIs, and docs—including llms.txt reads and deprecated endpoint hallucinations.",
+                content: [
+                    "Profound Launches Analytics to Track What Coding Agents Recommend: Startup Profound debuted its AI Coding Agent Experience platform, allowing software vendors to monitor how coding agents like Claude Code evaluate and select SDKs, APIs, and documentation.",
+                    "Tracking llms.txt & Hallucinated Endpoints: The tool tracks llms.txt reads and flags when agents hallucinate deprecated methods or outdated endpoints."
+                ],
+                codeSnippet: "# Example llms.txt discovery file for coding agents\nhttps://your-docs.example.com/llms.txt",
+                sources: [
+                    { label: "Coding With Milan YouTube", url: "https://www.youtube.com/@CodingWithMilan-r1x" }
+                ],
+                image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- CODING WITH MILAN #6 ---
+            {
+                id: "cwm-12102026-euvic-us-agentic-squads-code-review",
+                channel: "Coding with Milan",
+                tag: "Engineering Workflows & Code Review",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Euvic US Debuts \"Agentic Squads\" to Fix AI Code-Review Bottlenecks",
+                summary: "Citing data that AI-assisted developers finish 34% more tasks while code reviews take five times longer, Euvic US launched cross-functional Agentic Squads combining analysts, engineers, and QA specialists.",
+                content: [
+                    "Euvic US Debuts \"Agentic Squads\" to Fix AI Code-Review Bottlenecks: Citing data that AI-assisted developers finish 34% more tasks while code reviews take five times longer, Euvic US launched Agentic Squads.",
+                    "Eliminating Departmental Handoffs: These cross-functional pods combine analysts, engineers, and QA specialists into a single shared AI workflow to eliminate departmental handoffs."
+                ],
+                sources: [
+                    { label: "Coding With Milan YouTube", url: "https://www.youtube.com/@CodingWithMilan-r1x" }
+                ],
+                image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- CODING WITH MILAN #7 ---
+            {
+                id: "cwm-12102026-cintoo-mcp-connector-3d-reality-capture",
+                channel: "Coding with Milan",
+                tag: "Model Context Protocol & 3D Data",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Cintoo Connects 3D Reality Capture Data to AI Assistants via MCP",
+                summary: "Cloud software provider Cintoo launched an open Model Context Protocol (MCP) connector alongside its new AI Studio, linking BIM/CAD and reality-capture scans directly to public or sovereign AI models.",
+                content: [
+                    "Cintoo Connects 3D Reality Capture Data to AI Assistants via MCP: Cloud software provider Cintoo launched an open Model Context Protocol (MCP) connector alongside its new AI Studio.",
+                    "Automated QA/QC Without Token Bloat: Developers and engineers can now link BIM/CAD and reality-capture scans directly to public or sovereign AI models to automate QA/QC workflows without burning tokens on finished apps."
+                ],
+                codeSnippet: "// Connect AI Studio / MCP client to Cintoo spatial scan server\n{\n  \"mcpServers\": {\n    \"cintoo-studio\": { \"command\": \"npx\", \"args\": [\"@cintoo/mcp-server\"] }\n  }\n}",
+                sources: [
+                    { label: "Coding With Milan YouTube", url: "https://www.youtube.com/@CodingWithMilan-r1x" }
+                ],
+                image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- CODING WITH MILAN #8 ---
+            {
+                id: "cwm-12102026-security-leaders-warn-slopsquatting",
+                channel: "Coding with Milan",
+                tag: "Software Supply Chain & AppSec",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: false,
+                title: "Security Leaders Warn of \"Slopsquatting\" in AI Software Supply Chains",
+                summary: "New guidance published today in Forbes urges engineering teams to treat AI coding agents as untrusted supply-chain links, warning of \"slopsquatting\" via hallucinated package names and recommending SLSA and Sigstore provenance.",
+                content: [
+                    "Security Leaders Warn of \"Slopsquatting\" in AI Software Supply Chains: New guidance published today in Forbes urges engineering teams to treat AI coding agents as untrusted supply-chain links.",
+                    "Provenance via SLSA and Sigstore: Security experts warn of \"slopsquatting\"—where attackers register non-existent package names hallucinated by LLMs—and recommend cryptographic provenance tracking via SLSA and Sigstore."
+                ],
+                codeSnippet: "# Verify build provenance and artifact signatures with Cosign / Sigstore\ncosign verify-blob --signature artifact.sig --certificate artifact.crt artifact.tar.gz",
+                sources: [
+                    { label: "Coding With Milan YouTube", url: "https://www.youtube.com/@CodingWithMilan-r1x" }
+                ],
+                image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- CODING WITH MILAN #9 ---
+            {
+                id: "cwm-12102026-replaylens-local-inspector-claude-code-jsonl",
+                channel: "Coding with Milan",
+                tag: "Observability & Claude Code",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "ReplayLens Releases Local Inspector for Claude Code JSONL Sessions",
+                summary: "Developer tooling creator ReplayLens launched a lightweight local utility designed to parse and inspect Claude Code JSONL session logs offline for granular visibility into token usage, tool calls, and context windows.",
+                content: [
+                    "ReplayLens Releases Local Inspector for Claude Code JSONL Sessions: Developer tooling creator ReplayLens launched a lightweight local utility designed to parse and inspect Claude Code JSONL session logs.",
+                    "Offline Context & Tool Call Visibility: The tool gives developers granular visibility into token usage, tool calls, and context window behavior offline."
+                ],
+                codeSnippet: "# Inspect local Claude Code session logs offline with ReplayLens\nreplaylens inspect ~/.claude/projects/**/session.jsonl",
+                sources: [
+                    { label: "Coding With Milan YouTube", url: "https://www.youtube.com/@CodingWithMilan-r1x" }
+                ],
+                image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- CODING WITH MILAN #10 ---
+            {
+                id: "cwm-12102026-developer-claude-code-physical-terrace-roof",
+                channel: "Coding with Milan",
+                tag: "Agentic Workflows & Engineering Craft",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Developer Uses Claude Code to Design and Build a Physical Terrace Roof",
+                summary: "A viral Hacker News thread highlighted a developer who used Anthropic's Claude Code to plan and construct a physical terrace roof, prompting structural engineers to remind builders to verify LLM outputs against local building codes.",
+                content: [
+                    "Developer Uses Claude Code to Design and Build a Physical Terrace Roof: A viral Hacker News thread highlighted a developer who used Anthropic’s Claude Code to plan and construct a physical terrace roof.",
+                    "Always Verify Against Local Codes: While praised as a creative use of agentic reasoning, structural engineers quickly weighed in to remind developers that LLM outputs must be verified against local building codes."
+                ],
+                sources: [
+                    { label: "Coding With Milan YouTube", url: "https://www.youtube.com/@CodingWithMilan-r1x" }
+                ],
+                image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // =========================================================================
+            // PART 2: TODAYTECH CONSUMER TECH NEWS (DECEMBER 10, 2026)
+            // =========================================================================
+
+            // --- TODAYTECH #1 ---
+            {
+                id: "tt-12102026-amazon-mobile-alexa-ai-devices-2027",
+                channel: "TodayTech",
+                tag: "AI Hardware & Kindle",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: false,
+                title: "Amazon Plans a \"Slew\" of Mobile Alexa AI Devices Starting in 2027",
+                summary: "Amazon SVP Panos Panay revealed a new wave of mobile hardware for 2027 to bring an agent-like Alexa outside the home, while noting Kindle sales are hitting a 10-year high as consumers seek distraction-free sanctuaries.",
+                content: [
+                    "Amazon Plans a \"Slew\" of Mobile Alexa AI Devices Starting in 2027: Amazon SVP Panos Panay revealed that the company is developing a new wave of mobile hardware for 2027 designed to bring an agent-like version of Alexa outside the home.",
+                    "Kindle Hits 10-Year Sales High: Panay also noted that Kindle sales are hitting a 10-year high as consumers seek distraction-free sanctuaries away from smartphones."
+                ],
+                sources: [
+                    { label: "TodayTech YouTube", url: "https://www.youtube.com/@TodayTech-l9z" }
+                ],
+                image: "https://images.unsplash.com/photo-1592478411213-6153e4ebc07d?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- TODAYTECH #2 ---
+            {
+                id: "tt-12102026-google-launches-gemini-minis",
+                channel: "TodayTech",
+                tag: "Google AI & Assistants",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Google Launches \"Gemini Minis\" Workspace Assistants Including Dots and Muse",
+                summary: "Google introduced Gemini Minis, a lineup of personality-driven digital assistants—including characters named Dots and Muse—designed to help everyday users manage daily tasks, schedules, and lightweight creative work.",
+                content: [
+                    "Google Launches \"Gemini Minis\" Workspace Assistants: Google introduced Gemini Minis, a lineup of personality-driven digital assistants—including characters named Dots and Muse.",
+                    "Everyday Tasks & Lightweight Creativity: The assistants are designed to help everyday users manage daily tasks, schedules, and lightweight creative work."
+                ],
+                sources: [
+                    { label: "TodayTech YouTube", url: "https://www.youtube.com/@TodayTech-l9z" }
+                ],
+                image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- TODAYTECH #3 ---
+            {
+                id: "tt-12102026-xiaomi-18-officially-launches-in-china",
+                channel: "TodayTech",
+                tag: "Smartphones & Mobile",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Xiaomi 18 Officially Launches in China Ahead of December Flagship Wave",
+                summary: "Xiaomi unveiled its flagship Xiaomi 18 smartphone in China, kicking off a busy December mobile release calendar ahead of upcoming launches from Vivo and Oppo.",
+                content: [
+                    "Xiaomi 18 Officially Launches in China: Xiaomi unveiled its flagship Xiaomi 18 smartphone in China.",
+                    "Busy December Smartphone Lineup: The launch kicks off a busy December mobile release calendar ahead of upcoming launches from Vivo and Oppo."
+                ],
+                sources: [
+                    { label: "TodayTech YouTube", url: "https://www.youtube.com/@TodayTech-l9z" }
+                ],
+                image: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- TODAYTECH #4 ---
+            {
+                id: "tt-12102026-oura-joins-arpa-h-heart-failure-project",
+                channel: "TodayTech",
+                tag: "Wearables & Health Tech",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Oura Joins Federal ARPA-H Project to Detect Heart Failure Early",
+                summary: "Smart ring maker Oura joined the $2 million federal ADVOCATE research program to develop FDA-authorized AI tools using biometric ring data to detect fluid buildup and worsening heart failure symptoms early.",
+                content: [
+                    "Oura Joins Federal ARPA-H Project to Detect Heart Failure Early: Smart ring maker Oura joined the $2 million federal ADVOCATE research program.",
+                    "Proactive Biometric Monitoring: The initiative aims to develop FDA-authorized AI tools that use biometric ring data to detect fluid buildup and worsening heart failure symptoms before patients require emergency room care."
+                ],
+                sources: [
+                    { label: "TodayTech YouTube", url: "https://www.youtube.com/@TodayTech-l9z" }
+                ],
+                image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- TODAYTECH #5 ---
+            {
+                id: "tt-12102026-commodore-callback-retro-flip-phone",
+                channel: "TodayTech",
+                tag: "Retro Hardware & Flip Phones",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "The Commodore Callback Brings Back the Retro Flip Phone",
+                summary: "Hardware makers unveiled the Commodore Callback, a nostalgia-fueled modern flip phone blending classic Commodore branding with functional everyday mobile features.",
+                content: [
+                    "The Commodore Callback Brings Back the Retro Flip Phone: Hardware makers unveiled the Commodore Callback, a nostalgia-fueled modern flip phone.",
+                    "Classic Branding Meets Daily Utility: The device blends classic Commodore branding with functional everyday mobile features."
+                ],
+                sources: [
+                    { label: "TodayTech YouTube", url: "https://www.youtube.com/@TodayTech-l9z" }
+                ],
+                image: "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- TODAYTECH #6 ---
+            {
+                id: "tt-12102026-tech-industry-warns-eu-product-act-refurbished",
+                channel: "TodayTech",
+                tag: "Regulation & Refurbished Tech",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Tech Industry Warns EU Product Act Will Raise Refurbished Gadget Prices",
+                summary: "European trade group CCIA Europe warned that the EU's proposed Product Act will force second-hand and refurbished electronics sellers into costly factory-level conformity checks, potentially raising prices.",
+                content: [
+                    "Tech Industry Warns EU Product Act Will Raise Refurbished Gadget Prices: European trade group CCIA Europe warned that the EU's proposed Product Act will force second-hand and refurbished electronics sellers to undergo costly factory-level conformity checks.",
+                    "Impact on Budget Shoppers: The group warned these requirements could drive up prices and limit choices for budget-conscious shoppers."
+                ],
+                sources: [
+                    { label: "TodayTech YouTube", url: "https://www.youtube.com/@TodayTech-l9z" }
+                ],
+                image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- TODAYTECH #7 ---
+            {
+                id: "tt-12102026-memory-chip-shortage-hardware-redesigns",
+                channel: "TodayTech",
+                tag: "Memory & Hardware Supply Chain",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: false,
+                title: "Memory Chip Shortage Forces Hardware Redesigns Across Electronics",
+                summary: "Amazon confirmed it has had to redesign upcoming Fire TV devices to use less memory amid a prolonged global DRAM and NAND flash shortage driven by AI data centers that executives warn could last at least two years.",
+                content: [
+                    "Memory Chip Shortage Forces Hardware Redesigns Across Electronics: Amazon confirmed it has had to redesign upcoming Fire TV devices to use less memory amid a prolonged global DRAM and NAND flash shortage.",
+                    "Two-Year Pricing Pressure: Executives warn that supply constraints driven by AI data centers will continue impacting consumer gadget pricing for at least two years."
+                ],
+                sources: [
+                    { label: "TodayTech YouTube", url: "https://www.youtube.com/@TodayTech-l9z" }
+                ],
+                image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- TODAYTECH #8 ---
+            {
+                id: "tt-12102026-apple-m6-macbook-pro-ipad-mini-a20-pro-reviews",
+                channel: "TodayTech",
+                tag: "Apple Silicon & Reviews",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: false,
+                title: "Apple's M6 MacBook Pro and iPad Mini A20 Pro Top December Reviews",
+                summary: "Early December hardware benchmarks and hands-on tests spotlighted Apple's 14-inch MacBook Pro with M6—praised for 24-hour battery life and 30% faster graphics—alongside the redesigned iPad mini A20 Pro and M6 iMac.",
+                content: [
+                    "Apple's M6 MacBook Pro and iPad Mini A20 Pro Top December Reviews: Early December hardware benchmarks and hands-on tests spotlighted Apple's 14-inch MacBook Pro with M6—praised for its 24-hour battery life and 30% faster graphics.",
+                    "Full M6 & A20 Pro Lineup Spotlight: Reviewers also highlighted the redesigned iPad mini A20 Pro and M6 iMac in December testing."
+                ],
+                sources: [
+                    { label: "TodayTech YouTube", url: "https://www.youtube.com/@TodayTech-l9z" }
+                ],
+                image: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- TODAYTECH #9 ---
+            {
+                id: "tt-12102026-sony-wh-ch530-budget-headphones-reviews",
+                channel: "TodayTech",
+                tag: "Audio & Headphones",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Sony WH-CH530 Budget Headphones Earn High Marks for Audio Quality",
+                summary: "Sony's new WH-CH530 over-ear wireless headphones stood out in December audio testing, earning praise from reviewers for warm bass and solid battery life at an entry-level price point.",
+                content: [
+                    "Sony WH-CH530 Budget Headphones Earn High Marks for Audio Quality: Sony’s new WH-CH530 over-ear wireless headphones stood out in December audio testing.",
+                    "Entry-Level Value: Reviewers praised the headphones for delivering warm bass and solid battery life at an entry-level price point."
+                ],
+                sources: [
+                    { label: "TodayTech YouTube", url: "https://www.youtube.com/@TodayTech-l9z" }
+                ],
+                image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // --- TODAYTECH #10 ---
+            {
+                id: "tt-12102026-allstate-ceo-addresses-consumer-tech-outage",
+                channel: "TodayTech",
+                tag: "Outages & Infrastructure",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Allstate CEO Addresses Widespread Consumer Tech Outage",
+                summary: "Following a major service disruption affecting policyholders nationwide, Allstate's CEO stated that the widespread tech outage was executed \"intentionally\" as a necessary infrastructure measure.",
+                content: [
+                    "Allstate CEO Addresses Widespread Consumer Tech Outage: Following a major service disruption affecting policyholders nationwide, Allstate’s CEO stated that the widespread tech outage was executed \"intentionally\" as a necessary infrastructure measure."
+                ],
+                sources: [
+                    { label: "TodayTech YouTube", url: "https://www.youtube.com/@TodayTech-l9z" }
+                ],
+                image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1000&q=80"
+            }
+        ];
+
+        let currentCategory = 'all';
+        let searchQuery = '';
+        let bookmarks = [];
+
+        function updateCounters() {
+            const total = articles.length;
+            const codingCount = articles.filter(a => a.channel === 'Coding with Milan').length;
+            const techTodayCount = articles.filter(a => a.channel === 'TodayTech').length;
+
+            document.querySelectorAll('.total-article-count').forEach(el => el.textContent = total);
+            document.querySelectorAll('.coding-article-count').forEach(el => el.textContent = codingCount);
+            document.querySelectorAll('.techtoday-article-count').forEach(el => el.textContent = techTodayCount);
+            
+            const countNum = document.getElementById('countNum');
+            if (countNum) countNum.textContent = total;
+        }
+
+        function handleSearch(isMobile = false) {
+            const input = document.getElementById(isMobile ? 'mobileSearchInput' : 'searchInput');
+            searchQuery = input.value.toLowerCase().trim();
+            renderNewsGrid();
+        }
+
+        function getFilteredArticles() {
+            return articles.filter(article => {
+                const matchesCategory = currentCategory === 'all' || article.channel === currentCategory;
+                const matchesSearch = !searchQuery || 
+                    article.title.toLowerCase().includes(searchQuery) || 
+                    article.summary.toLowerCase().includes(searchQuery) ||
+                    article.tag.toLowerCase().includes(searchQuery) ||
+                    article.content.some(p => p.toLowerCase().includes(searchQuery));
+                return matchesCategory && matchesSearch;
+            });
+        }
+
+        function renderFeaturedHero() {
+            const container = document.getElementById('featuredHeroContainer');
+            if (!container) return;
+
+            const filtered = getFilteredArticles();
+            if (filtered.length === 0) {
+                container.innerHTML = '';
+                document.getElementById('emptyState').classList.remove('hidden');
+                return;
+            } else {
+                document.getElementById('emptyState').classList.add('hidden');
+            }
+
+            const mainStory = filtered.find(a => a.featured) || filtered[0];
+            const sideStories = filtered.filter(a => a.id !== mainStory.id).slice(0, 3);
+
+            container.innerHTML = `
+                <!-- Main Featured Story Left -->
+                <div class="lg:col-span-7 bg-white dark:bg-darkCard rounded-3xl border border-gray-200 dark:border-darkBorder shadow-md overflow-hidden flex flex-col justify-between media-shadow-hover">
+                    <div>
+                        <div class="relative h-64 sm:h-80 overflow-hidden bg-slate-900">
+                            <img src="${mainStory.image}" alt="${mainStory.title}" class="w-full h-full object-cover opacity-90 transform hover:scale-105 transition duration-500" onerror="this.src='https://placehold.co/900x500/090D16/FFCC00?text=MilanMediaChannels'">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+                            <div class="absolute top-4 left-4 flex flex-wrap items-center gap-2">
+                                ${mainStory.isToday ? `<span class="bg-amber-400 text-slate-950 text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-wider shadow-lg">Top Story Today &bull; ${mainStory.date}</span>` : `<span class="bg-brandGreen text-white text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-wider shadow-lg">Featured Story</span>`}
+                                <span class="bg-slate-900/80 backdrop-blur-md text-brandYellow text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider border border-slate-700">
+                                    ${mainStory.channel}
+                                </span>
+                            </div>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <div class="text-[11px] font-bold text-slate-300 mb-1 flex items-center gap-2">
+                                    <span>${mainStory.tag}</span> &bull; <span class="${mainStory.isToday ? 'text-brandYellow font-extrabold' : ''}">${mainStory.date}</span>
+                                </div>
+                                <h2 onclick="openArticleModal('${mainStory.id}')" class="text-xl sm:text-2xl font-black text-white leading-tight cursor-pointer hover:text-brandYellow transition line-clamp-2">
+                                    ${mainStory.title}
+                                </h2>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed line-clamp-3">
+                                ${mainStory.summary}
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 py-4 bg-gray-50 dark:bg-slate-900/60 border-t border-gray-200 dark:border-slate-800 flex items-center justify-between">
+                        <button onclick="openArticleModal('${mainStory.id}')" class="bg-slate-900 dark:bg-brandGreen hover:opacity-90 text-white font-bold text-xs px-4 py-2 rounded-xl transition flex items-center gap-2">
+                            Read Full Breakdown <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                        <button onclick="toggleBookmark('${mainStory.id}')" class="text-xs font-bold text-gray-500 dark:text-slate-400 hover:text-brandYellow transition flex items-center gap-1.5">
+                            <i class="fa-solid fa-bookmark ${bookmarks.includes(mainStory.id) ? 'text-brandYellow' : ''}"></i>
+                            ${bookmarks.includes(mainStory.id) ? 'Saved' : 'Save Story'}
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Column Top Stories -->
+                <div class="lg:col-span-5 flex flex-col justify-between space-y-4">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-black uppercase tracking-wider text-slate-500 dark:text-slate-400 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-brandGreen"></span> Today's Top Highlights
+                        </span>
+                        <span class="text-[11px] font-bold text-brandGreen">Edition: ${TODAY_DATE}</span>
+                    </div>
+                    ${sideStories.map(story => {
+                        const isCoding = story.channel === 'Coding with Milan';
+                        return `
+                            <div class="bg-white dark:bg-darkCard rounded-2xl p-4 border ${story.isToday ? 'border-brandYellow/70 dark:border-brandYellow/60' : 'border-gray-200 dark:border-darkBorder'} shadow-sm media-shadow-hover flex flex-col justify-between">
+                                <div>
+                                    <div class="flex items-center justify-between gap-2 mb-1.5">
+                                        <div class="flex items-center gap-1.5">
+                                            <span class="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded ${isCoding ? 'bg-emerald-500/15 text-brandGreen' : 'bg-amber-500/15 text-brandYellowDark dark:text-brandYellow'}">
+                                                ${story.channel}
+                                            </span>
+                                            ${story.isToday ? `<span class="text-[9px] font-black uppercase px-2 py-0.5 rounded bg-brandYellow text-slate-950">NEW TODAY</span>` : ''}
+                                        </div>
+                                        <span class="text-[11px] ${story.isToday ? 'font-bold text-brandGreen dark:text-brandYellow' : 'text-gray-400'}">${story.date}</span>
+                                    </div>
+                                    <h3 onclick="openArticleModal('${story.id}')" class="text-sm font-extrabold text-slate-900 dark:text-white leading-snug cursor-pointer hover:text-brandGreen transition line-clamp-2 mb-1.5">
+                                        ${story.title}
+                                    </h3>
+                                    <p class="text-xs text-gray-500 dark:text-slate-400 line-clamp-2">
+                                        ${story.summary}
+                                    </p>
+                                </div>
+                                <div class="mt-3 pt-2 border-t border-gray-100 dark:border-slate-800/80 flex items-center justify-between text-[11px]">
+                                    <span class="font-semibold text-slate-600 dark:text-slate-300">By ${story.author} &bull; ${story.readTime}</span>
+                                    <button onclick="openArticleModal('${story.id}')" class="font-bold text-brandGreen hover:underline">
+                                        Read &rarr;
+                                    </button>
+                                </div>
+                            </div>
+                        `;
+                    }).join('')}
+                </div>
+            `;
+        }
+
+        function renderNewsGrid() {
+            renderFeaturedHero();
+            const grid = document.getElementById('newsGrid');
+            if (!grid) return;
+
+            const filtered = getFilteredArticles();
+            const mainStory = filtered.find(a => a.featured) || filtered[0];
+            const sideStoryIds = new Set(filtered.filter(a => a.id !== mainStory?.id).slice(0, 3).map(s => s.id));
+            const remainingStories = filtered.filter(a => a.id !== mainStory?.id && !sideStoryIds.has(a.id));
+
+            if (remainingStories.length === 0) {
+                grid.innerHTML = '';
+                return;
+            }
+
+            grid.innerHTML = remainingStories.map(article => {
+                const isCoding = article.channel === 'Coding with Milan';
+                return `
+                    <article class="bg-white dark:bg-darkCard rounded-3xl border border-gray-200 dark:border-darkBorder overflow-hidden shadow-sm media-shadow-hover flex flex-col justify-between">
+                        <div>
+                            <div class="relative h-48 overflow-hidden bg-slate-900">
+                                <img src="${article.image}" alt="${article.title}" class="w-full h-full object-cover hover:scale-105 transition duration-500" onerror="this.src='https://placehold.co/600x400/090D16/FFCC00?text=MilanMediaChannels'">
+                                <div class="absolute top-3 left-3 flex items-center gap-1.5">
+                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md shadow-md ${isCoding ? 'bg-brandGreen text-white' : 'bg-brandYellow text-slate-950'}">
+                                        ${article.channel}
+                                    </span>
+                                    ${article.isToday ? `<span class="text-[9px] font-black uppercase tracking-wider px-2 py-1 rounded-md shadow-md bg-slate-950 text-brandYellow border border-brandYellow/40">TODAY</span>` : ''}
+                                </div>
+                            </div>
+                            <div class="p-5">
+                                <div class="flex items-center justify-between text-[11px] text-gray-400 mb-2 font-medium">
+                                    <span>${article.tag}</span>
+                                    <span>${article.readTime}</span>
+                                </div>
+                                <h3 onclick="openArticleModal('${article.id}')" class="text-base font-extrabold text-slate-900 dark:text-white leading-snug cursor-pointer hover:text-brandGreen transition line-clamp-2 mb-2">
+                                    ${article.title}
+                                </h3>
+                                <p class="text-xs text-gray-600 dark:text-slate-300 line-clamp-3 leading-relaxed">
+                                    ${article.summary}
+                                </p>
+                            </div>
+                        </div>
+                        <div class="px-5 py-3.5 bg-gray-50 dark:bg-slate-900/50 border-t border-gray-100 dark:border-slate-800 flex items-center justify-between">
+                            <div class="text-[11px] font-bold text-slate-700 dark:text-slate-300">
+                                By ${article.author} <span class="${article.isToday ? 'text-brandGreen font-bold' : 'text-gray-400 font-normal'}">&bull; ${article.date}</span>
+                            </div>
+                            <button onclick="openArticleModal('${article.id}')" class="text-xs font-extrabold text-brandGreen hover:underline flex items-center gap-1">
+                                Read <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                            </button>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        function filterCategory(category) {
+            currentCategory = category;
+            
+            document.querySelectorAll('.cat-pill').forEach(btn => {
+                if (btn.textContent.includes(category) || (category === 'all' && btn.textContent.includes('All Stories'))) {
+                    btn.className = 'cat-pill active-pill px-4 py-1.5 rounded-full text-xs font-bold transition-all bg-slate-900 dark:bg-white text-white dark:text-slate-900';
+                } else {
+                    btn.className = 'cat-pill px-4 py-1.5 rounded-full text-xs font-bold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-gray-200 dark:border-slate-700 hover:border-brandGreen transition-all';
+                }
+            });
+
+            renderNewsGrid();
+        }
+
+        function formatParagraph(text) {
+            const colonIndex = text.indexOf(': ');
+            if (colonIndex > 0 && colonIndex < 85) {
+                const heading = text.slice(0, colonIndex + 1);
+                const rest = text.slice(colonIndex + 2);
+                return `<p><strong class="text-slate-900 dark:text-white font-extrabold">${heading}</strong> ${rest}</p>`;
+            }
+            return `<p>${text}</p>`;
+        }
+
+        function openArticleModal(id) {
+            const article = articles.find(a => a.id === id);
+            if (!article) return;
+
+            const isCoding = article.channel === 'Coding with Milan';
+            const modalContent = document.getElementById('modalContent');
+            
+            modalContent.innerHTML = `
+                <div class="relative h-72 sm:h-96 bg-slate-950 overflow-hidden">
+                    <img src="${article.image}" alt="${article.title}" class="w-full h-full object-cover opacity-85">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent"></div>
+                    <button onclick="closeArticleModal()" class="absolute top-4 right-4 bg-slate-900/80 hover:bg-slate-900 text-white w-10 h-10 rounded-full flex items-center justify-center text-lg backdrop-blur-md transition shadow-lg">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <div class="flex flex-wrap items-center gap-2 mb-2">
+                            <span class="text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full ${isCoding ? 'bg-brandGreen text-white' : 'bg-brandYellow text-slate-950'}">
+                                ${article.channel}
+                            </span>
+                            ${article.isToday ? `<span class="text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full bg-amber-400 text-slate-950">Posted Today &bull; ${article.date}</span>` : ''}
+                            <span class="text-xs font-bold text-slate-300 bg-slate-900/70 px-3 py-1 rounded-full backdrop-blur-md">
+                                ${article.tag}
+                            </span>
+                        </div>
+                        <h2 class="text-xl sm:text-3xl font-black text-white leading-tight">
+                            ${article.title}
+                        </h2>
+                    </div>
+                </div>
+                <div class="p-6 sm:p-8">
+                    <div class="flex flex-wrap items-center gap-2 text-xs text-gray-500 dark:text-slate-400 pb-5 mb-6 border-b border-gray-200 dark:border-slate-800">
+                        <span>By <strong class="text-slate-900 dark:text-white">${article.author}</strong></span>
+                        <span>&bull;</span>
+                        <span class="${article.isToday ? 'text-brandGreen dark:text-brandYellow font-bold' : ''}">${article.date}</span>
+                        <span>&bull;</span>
+                        <span>${article.readTime}</span>
+                    </div>
+                    <div class="space-y-4 text-sm sm:text-base text-gray-700 dark:text-slate-300 leading-relaxed">
+                        ${article.content.map(p => formatParagraph(p)).join('')}
+                    </div>
+                    ${article.codeSnippet ? `
+                        <div class="mt-6 bg-slate-950 text-emerald-400 font-mono text-xs p-4 rounded-2xl border border-slate-800 overflow-x-auto">
+                            <div class="text-[10px] uppercase tracking-wider text-slate-400 mb-1.5">// Developer Command / Snippet</div>
+                            <pre class="whitespace-pre-wrap">${article.codeSnippet}</pre>
+                        </div>
+                    ` : ''}
+                    ${article.sources && article.sources.length ? `
+                        <div class="mt-6 pt-4 border-t border-gray-200 dark:border-slate-800">
+                            <div class="text-[10px] font-black uppercase tracking-wider text-gray-400 mb-2">Referenced Coverage</div>
+                            <div class="flex flex-wrap gap-2">
+                                ${article.sources.map(src => `
+                                    <a href="${src.url}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold px-3 py-1.5 rounded-lg bg-gray-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:text-brandGreen transition inline-flex items-center gap-1.5">
+                                        <span>${src.label}</span>
+                                        <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+                                    </a>
+                                `).join('')}
+                            </div>
+                        </div>
+                    ` : ''}
+                    <div class="mt-8 pt-4 border-t border-gray-200 dark:border-slate-800 flex items-center justify-between">
+                        <button onclick="toggleBookmark('${article.id}'); openArticleModal('${article.id}');" class="px-4 py-2 rounded-xl bg-gray-100 dark:bg-slate-800 text-xs font-bold text-slate-800 dark:text-slate-200 hover:text-brandYellow transition flex items-center gap-2">
+                            <i class="fa-solid fa-bookmark ${bookmarks.includes(article.id) ? 'text-brandYellow' : ''}"></i>
+                            ${bookmarks.includes(article.id) ? 'Saved in Reading List' : 'Save to Reading List'}
+                        </button>
+                        <button onclick="closeArticleModal()" class="px-5 py-2 rounded-xl bg-brandGreen hover:bg-emerald-700 text-white text-xs font-bold transition">
+                            Done Reading
+                        </button>
+                    </div>
+                </div>
+            `;
+
+            const modal = document.getElementById('articleModal');
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeArticleModal() {
+            document.getElementById('articleModal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        function toggleBookmark(id) {
+            const idx = bookmarks.indexOf(id);
+            if (idx === -1) {
+                bookmarks.push(id);
+                showToast('Story added to your Saved Reading List');
+            } else {
+                bookmarks.splice(idx, 1);
+                showToast('Story removed from Reading List');
+            }
+            document.getElementById('bookmarkBadge').textContent = bookmarks.length;
+            renderBookmarks();
+            renderNewsGrid();
+        }
+
+        function renderBookmarks() {
+            const list = document.getElementById('bookmarkList');
+            if (bookmarks.length === 0) {
+                list.innerHTML = `
+                    <div class="text-center py-12 text-gray-400 text-xs">
+                        <i class="fa-regular fa-bookmark text-2xl mb-2 block"></i>
+                        No saved articles yet. Click the bookmark icon on any story to save it here.
+                    </div>
+                `;
+                return;
+            }
+
+            list.innerHTML = bookmarks.map(id => {
+                const item = articles.find(a => a.id === id);
+                if (!item) return '';
+                return `
+                    <div class="p-3.5 rounded-xl bg-gray-50 dark:bg-slate-900 border border-gray-200 dark:border-slate-800">
+                        <div class="flex items-center justify-between text-[10px] font-bold text-brandGreen mb-1">
+                            <span>${item.channel} &bull; ${item.date}</span>
+                            <button onclick="toggleBookmark('${item.id}')" class="text-gray-400 hover:text-red-400">Remove</button>
+                        </div>
+                        <h4 onclick="openArticleModal('${item.id}'); toggleBookmarkDrawer();" class="text-xs font-extrabold text-slate-900 dark:text-white cursor-pointer hover:text-brandGreen">
+                            ${item.title}
+                        </h4>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function toggleBookmarkDrawer() {
+            const drawer = document.getElementById('bookmarkDrawer');
+            drawer.classList.toggle('translate-x-full');
+        }
+
+        function toggleDarkMode() {
+            document.documentElement.classList.toggle('dark');
+        }
+
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMessage').textContent = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 2600);
+        }
+
+        document.getElementById('articleModal').addEventListener('click', (e) => {
+            if (e.target.id === 'articleModal') closeArticleModal();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeArticleModal();
+            }
+        });
+
+        // Initialize Page
+        updateCounters();
+        renderBookmarks();
+        renderNewsGrid();
+    </script>
+</body>
+</html>
