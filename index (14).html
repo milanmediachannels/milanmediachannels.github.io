@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="7aae530d-745c-4b8c-a911-440fb4f7d76e"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MilanMediaChannels - Developer Insights, Hardware & Daily Tech Breakdown</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brandYellow: '#FFCC00',
+                        brandYellowDark: '#E6B800',
+                        brandGreen: '#059669',
+                        brandGreenDark: '#047857',
+                        darkBg: '#090D16',
+                        darkCard: '#131A29',
+                        darkBorder: '#1E293B',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'Fira Code', 'Monaco', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome & Google Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .media-shadow-hover { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .media-shadow-hover:hover { box-shadow: 0 16px 35px -6px rgba(0, 0, 0, 0.25); transform: translateY(-3px); }
+        .dark .media-shadow-hover:hover { box-shadow: 0 16px 35px -6px rgba(0, 0, 0, 0.8); }
+        
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #059669; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #FFCC00; }
+
+        .line-clamp-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        .line-clamp-3 {
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 dark:bg-darkBg text-gray-900 dark:text-gray-100 transition-colors duration-200 min-h-screen flex flex-col antialiased relative">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-slate-950 text-slate-300 text-[11px] py-2 px-4 border-b border-slate-800 font-medium">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex items-center space-x-3 overflow-hidden">
+                <span class="bg-brandGreen text-white text-[9px] font-black px-2 py-0.5 rounded uppercase tracking-wider shrink-0 flex items-center gap-1">
+                    <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span> <span id="topBarDate">01/02/2027</span>
+                </span>
+                <p class="truncate text-slate-300">
+                    <span class="text-brandYellow font-semibold">Today's Top Headlines (01/02/2027):</span> Samsung Prepares First Humanoid Robot for CES 2027; Smart AI Glasses Take Center Stage at CES; LG Unveils 116-inch Quad Colour Micro RGB AI TV; Autonomous Personal AI Agents Go Mainstream; "Vibe Coding" Lets Everyday Users Build Apps; Waymo Expands Robotaxi Service Globally; Screenless Pocket-Sized AI Hardware Challenges Smartphones; Meta Prepares Lightweight $1,299.99 VR Glasses; New U.S. Chip Export Curbs Become Law; Escalating AI Cyberattacks Trigger Warnings; Laravel Livewire Critical RCE Patch; AI-Assisted GCC Boosts for Older AMD Chips; Anthropic Open-Sources Rattle; PHP Patches 15 Flaws; Cognition Reaches $78B Valuation.
+                </p>
+            </div>
+            <!-- Social Quick Links -->
+            <div class="hidden md:flex items-center space-x-4 shrink-0 text-xs font-semibold">
+                <a href="https://www.youtube.com/@CodingWithMilan-r1x" target="_blank" rel="noopener noreferrer" class="hover:text-red-400 transition flex items-center gap-1.5">
+                    <i class="fa-brands fa-youtube text-red-500"></i> Coding With Milan
+                </a>
+                <a href="https://www.youtube.com/@TodayTech-l9z" target="_blank" rel="noopener noreferrer" class="hover:text-red-400 transition flex items-center gap-1.5">
+                    <i class="fa-brands fa-youtube text-red-500"></i> TodayTech
+                </a>
+                <a href="https://x.com/milanmediachann" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition flex items-center gap-1.5">
+                    <i class="fa-brands fa-x-twitter"></i> @milanmediachann
+                </a>
+                <a href="https://www.instagram.com/milanmediachannelshi" target="_blank" rel="noopener noreferrer" class="hover:text-pink-400 transition flex items-center gap-1.5">
+                    <i class="fa-brands fa-instagram text-pink-500"></i> Instagram
+                </a>
+                <a href="https://www.tiktok.com/milanmediachannels" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition flex items-center gap-1.5">
+                    <i class="fa-brands fa-tiktok text-cyan-400"></i> TikTok
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="bg-white dark:bg-darkCard border-b border-gray-200 dark:border-darkBorder sticky top-0 z-40 transition-colors shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Main Brand Logo -->
+                <a href="#" onclick="filterCategory('all'); return false;" class="flex items-center space-x-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brandYellow via-amber-400 to-brandGreen flex items-center justify-center shadow-md p-0.5">
+                        <div class="w-full h-full bg-slate-950 rounded-[10px] flex items-center justify-center text-brandYellow font-black text-xl">
+                            M
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="text-2xl font-black tracking-tighter text-slate-900 dark:text-white uppercase">Milan<span class="text-brandGreen">Media</span></span>
+                            <span class="bg-slate-900 text-brandYellow text-[10px] font-extrabold px-1.5 py-0.5 rounded tracking-widest uppercase">CHANNELS</span>
+                        </div>
+                        <p class="text-[10px] font-bold text-gray-500 dark:text-gray-400 tracking-wider uppercase">
+                            Handcrafted Developer Stories &amp; Tech Digest
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Desktop Category Navigation -->
+                <nav class="hidden lg:flex items-center space-x-1 font-bold text-xs uppercase tracking-wider text-slate-700 dark:text-slate-300">
+                    <button onclick="filterCategory('all')" class="nav-btn px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-slate-800 transition text-brandGreen font-black">
+                        All Stories (<span class="total-article-count">0</span>)
+                    </button>
+                    <button onclick="filterCategory('Coding with Milan')" class="nav-btn px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-slate-800 transition flex items-center gap-1.5 text-slate-900 dark:text-white">
+                        <span class="w-2 h-2 rounded-full bg-brandGreen inline-block"></span> Coding with Milan (<span class="coding-article-count">0</span>)
+                    </button>
+                    <button onclick="filterCategory('TodayTech')" class="nav-btn px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-slate-800 transition flex items-center gap-1.5 text-slate-900 dark:text-white">
+                        <span class="w-2 h-2 rounded-full bg-brandYellow inline-block"></span> TodayTech (<span class="techtoday-article-count">0</span>)
+                    </button>
+                </nav>
+
+                <!-- Utility Actions -->
+                <div class="flex items-center space-x-3">
+                    <div class="relative hidden sm:block">
+                        <input type="text" id="searchInput" oninput="handleSearch()" placeholder="Search CES 2027, Rattle, Livewire, Waymo, Cognition..." 
+                            class="w-56 lg:w-72 pl-9 pr-4 py-2 text-xs font-medium bg-gray-100 dark:bg-slate-800 border border-gray-300 dark:border-slate-700 rounded-full focus:outline-none focus:ring-2 focus:ring-brandGreen dark:text-white transition-all">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-gray-400 text-xs"></i>
+                    </div>
+
+                    <a href="https://milanmediachannels.github.io/milanmediachannelsapps.github.io/" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-gray-100 dark:bg-slate-800 text-brandGreen hover:text-brandYellow transition text-xs font-semibold relative flex items-center gap-1" title="MilanMediaChannelsApps Store">
+                        <i class="fa-solid fa-store text-sm"></i>
+                        <span class="hidden xl:inline text-[11px] font-bold">Apps Store</span>
+                    </a>
+
+                    <a href="#appDownloadSection" class="p-2 rounded-lg bg-gray-100 dark:bg-slate-800 text-brandGreen hover:text-brandYellow transition text-xs font-semibold relative flex items-center gap-1" title="Get Mobile App">
+                        <i class="fa-solid fa-mobile-screen-button text-sm"></i>
+                        <span class="hidden xl:inline text-[11px] font-bold">App</span>
+                    </a>
+
+                    <button onclick="toggleBookmarkDrawer()" class="p-2 rounded-lg bg-gray-100 dark:bg-slate-800 hover:text-brandYellow transition text-xs font-semibold relative" title="Saved Reading List">
+                        <i class="fa-solid fa-bookmark text-brandYellow text-sm"></i>
+                        <span id="bookmarkBadge" class="absolute -top-1 -right-1 bg-brandGreen text-white text-[9px] font-black w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                    </button>
+
+                    <button id="themeToggle" onclick="toggleDarkMode()" class="p-2 rounded-lg bg-gray-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:text-brandYellow transition text-sm" title="Toggle Theme">
+                        <i class="fa-solid fa-moon dark:hidden"></i>
+                        <i class="fa-solid fa-sun hidden dark:block text-brandYellow"></i>
+                    </button>
+
+                    <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-gray-100 dark:hover:bg-slate-800">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu Dropdown -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white dark:bg-darkCard border-b border-gray-200 dark:border-slate-800 px-4 pt-2 pb-4 space-y-2 text-xs uppercase font-bold">
+            <div class="relative my-2">
+                <input type="text" id="mobileSearchInput" oninput="handleSearch(true)" placeholder="Search CES 2027, Rattle, Livewire, Waymo, Cognition..." 
+                    class="w-full pl-9 pr-4 py-2 bg-gray-100 dark:bg-slate-800 border border-gray-300 dark:border-slate-700 rounded-lg text-slate-900 dark:text-white focus:outline-none">
+                <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-gray-400"></i>
+            </div>
+            <button onclick="filterCategory('all'); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded hover:bg-gray-100 dark:hover:bg-slate-800">All Stories (<span class="total-article-count">0</span>)</button>
+            <button onclick="filterCategory('Coding with Milan'); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded text-brandGreen hover:bg-gray-100 dark:hover:bg-slate-800">Coding with Milan (<span class="coding-article-count">0</span>)</button>
+            <button onclick="filterCategory('TodayTech'); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded text-brandYellowDark dark:text-brandYellow hover:bg-gray-100 dark:hover:bg-slate-800">TodayTech (<span class="techtoday-article-count">0</span>)</button>
+            <a href="https://milanmediachannels.github.io/milanmediachannelsapps.github.io/" target="_blank" rel="noopener noreferrer" class="block w-full text-left px-3 py-2 rounded text-brandGreen hover:bg-gray-100 dark:hover:bg-slate-800">MilanMediaChannelsApps Store &rarr;</a>
+            
+            <div class="pt-3 border-t border-gray-200 dark:border-slate-800 space-y-2 normal-case font-medium">
+                <div class="text-[10px] font-black text-gray-400 uppercase tracking-widest">Connect With Us</div>
+                <a href="https://www.youtube.com/@CodingWithMilan-r1x" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-slate-800 dark:text-slate-200 hover:text-red-500 py-1">
+                    <i class="fa-brands fa-youtube text-red-500 text-sm"></i> YouTube: @CodingWithMilan-r1x
+                </a>
+                <a href="https://www.youtube.com/@TodayTech-l9z" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-slate-800 dark:text-slate-200 hover:text-red-500 py-1">
+                    <i class="fa-brands fa-youtube text-red-500 text-sm"></i> YouTube: @TodayTech-l9z
+                </a>
+                <a href="https://www.instagram.com/milanmediachannelshi" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-slate-800 dark:text-slate-200 hover:text-pink-500 py-1">
+                    <i class="fa-brands fa-instagram text-pink-500 text-sm"></i> Instagram
+                </a>
+                <a href="https://www.tiktok.com/@milanmediachannels" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-slate-800 dark:text-slate-200 hover:text-cyan-400 py-1">
+                    <i class="fa-brands fa-tiktok text-cyan-400 text-sm"></i> TikTok
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Creator Welcome Banner -->
+    <div class="bg-gradient-to-r from-slate-900 via-slate-950 to-slate-900 border-b border-slate-800 py-6 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center space-x-4">
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-brandYellow to-brandGreen p-0.5 shrink-0 shadow-xl">
+                    <div class="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center font-black text-brandYellow text-xl">
+                        MF
+                    </div>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <h2 class="text-lg font-black text-white tracking-tight">Milan Filipovic</h2>
+                        <span class="bg-brandGreen text-white text-[9px] font-extrabold px-2 py-0.5 rounded-full">CREATOR &amp; TECH EDITOR</span>
+                    </div>
+                    <p class="text-xs text-slate-300 mt-0.5 max-w-xl leading-relaxed">
+                        Creator &amp; Tech Editor curating daily developer insights, security advisories, programming language releases, and consumer hardware news across Coding with Milan and TodayTech.
+                    </p>
+                </div>
+            </div>
+
+            <!-- YouTube Channel Badges -->
+            <div class="flex flex-wrap items-center gap-3 shrink-0">
+                <a href="https://www.youtube.com/@CodingWithMilan-r1x" target="_blank" rel="noopener noreferrer" 
+                   class="bg-red-600 hover:bg-red-700 text-white font-black text-xs px-4 py-2 rounded-xl transition flex items-center gap-2 shadow-lg hover:shadow-red-900/40">
+                    <i class="fa-brands fa-youtube text-base"></i> Coding With Milan
+                </a>
+                <a href="https://www.youtube.com/@TodayTech-l9z" target="_blank" rel="noopener noreferrer" 
+                   class="bg-slate-800 hover:bg-slate-700 text-brandYellow border border-slate-700 font-black text-xs px-4 py-2 rounded-xl transition flex items-center gap-2 shadow-lg">
+                    <i class="fa-brands fa-youtube text-red-500 text-base"></i> TodayTech Channel
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Editorial News Body -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
+
+        <!-- Category Filter Pills & Stats Header -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between mb-8 pb-4 border-b border-gray-200 dark:border-slate-800 gap-4">
+            <div class="flex items-center space-x-2 overflow-x-auto shrink-0 pb-1 md:pb-0">
+                <button onclick="filterCategory('all')" class="cat-pill active-pill px-4 py-1.5 rounded-full text-xs font-bold transition-all bg-slate-900 dark:bg-white text-white dark:text-slate-900">
+                    All Stories (<span class="total-article-count">0</span>)
+                </button>
+                <button onclick="filterCategory('Coding with Milan')" class="cat-pill px-4 py-1.5 rounded-full text-xs font-bold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-gray-200 dark:border-slate-700 hover:border-brandGreen transition-all">
+                    Coding with Milan (<span class="coding-article-count">0</span>)
+                </button>
+                <button onclick="filterCategory('TodayTech')" class="cat-pill px-4 py-1.5 rounded-full text-xs font-bold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-gray-200 dark:border-slate-700 hover:border-brandYellow transition-all">
+                    TodayTech (<span class="techtoday-article-count">0</span>)
+                </button>
+            </div>
+            
+            <div id="articleCounter" class="text-xs font-bold text-gray-500 dark:text-slate-400">
+                <span class="text-slate-800 dark:text-slate-200">01/02/2027</span> &bull; Showing <span id="countNum" class="text-brandGreen font-extrabold">0</span> curated stories by <span class="text-slate-800 dark:text-slate-200">Milan Filipovic</span>
+            </div>
+        </div>
+
+        <!-- Featured Story & Sidebar Grid -->
+        <div id="featuredHeroContainer" class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
+            <!-- Dynamic Main Hero Injected Here -->
+        </div>
+
+        <!-- MilanMediaChannelsApps Store Promotional Banner Ad -->
+        <section aria-label="MilanMediaChannelsApps Store Advertisement" class="mb-12 bg-gradient-to-r from-brandGreen via-emerald-700 to-slate-950 rounded-3xl p-6 sm:p-8 border border-emerald-400/30 text-white shadow-xl relative overflow-hidden">
+            <div class="absolute -right-12 -top-12 w-64 h-64 bg-brandYellow/20 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+                <div class="space-y-2 max-w-2xl">
+                    <div class="flex items-center gap-2">
+                        <span class="bg-brandYellow text-slate-950 text-[10px] font-black px-2.5 py-0.5 rounded uppercase tracking-wider">Official Store</span>
+                        <span class="bg-slate-950/50 text-emerald-100 text-[10px] font-bold px-2.5 py-0.5 rounded uppercase tracking-wider border border-white/15">Native Web Hub</span>
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-black tracking-tight text-white">
+                        Explore the MilanMediaChannelsApps Store
+                    </h3>
+                    <p class="text-xs sm:text-sm text-emerald-50/95 leading-relaxed">
+                        Browse and download official apps, utilities, and builds from our native site store—handpicked for developers and tech enthusiasts across the MilanMediaChannels ecosystem.
+                    </p>
+                </div>
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0 w-full lg:w-auto">
+                    <a href="https://milanmediachannels.github.io/milanmediachannelsapps.github.io/" target="_blank" rel="noopener noreferrer"
+                       class="bg-brandYellow hover:bg-brandYellowDark text-slate-950 font-black text-xs sm:text-sm px-6 py-3.5 rounded-2xl transition flex items-center justify-center gap-2 shadow-lg">
+                        <i class="fa-solid fa-store"></i> Open MilanMediaChannelsApps Store <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Official YouTube Media Hub Showcase -->
+        <section class="mb-12 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 rounded-3xl p-6 sm:p-8 border border-slate-800 shadow-2xl">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between mb-6 pb-4 border-b border-slate-800 gap-4">
+                <div>
+                    <span class="bg-red-600 text-white text-[10px] font-black px-2.5 py-1 rounded uppercase tracking-wider">Video Corner</span>
+                    <h3 class="text-2xl font-black text-white tracking-tight mt-1">Catch Up on Video Breakdowns</h3>
+                    <p class="text-xs text-slate-400 mt-0.5">Prefer watching over reading? Check out our latest videos on both channels.</p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <a href="https://www.youtube.com/@CodingWithMilan-r1x" target="_blank" rel="noopener noreferrer" class="bg-red-600 hover:bg-red-700 text-white text-xs font-bold px-4 py-2 rounded-xl transition flex items-center gap-2">
+                        <i class="fa-brands fa-youtube"></i> Coding Channel
+                    </a>
+                    <a href="https://www.youtube.com/@TodayTech-l9z" target="_blank" rel="noopener noreferrer" class="bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold px-4 py-2 rounded-xl transition flex items-center gap-2 border border-slate-700">
+                        <i class="fa-brands fa-youtube text-red-500 text-base"></i> TodayTech
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Channel Card 1 -->
+                <div class="bg-slate-900/90 rounded-2xl p-5 border border-slate-800 flex flex-col justify-between hover:border-red-500/50 transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-extrabold text-red-500 flex items-center gap-1.5"><i class="fa-brands fa-youtube"></i> Coding With Milan</span>
+                            <span class="text-[10px] bg-slate-800 text-slate-400 px-2 py-0.5 rounded font-mono">@CodingWithMilan-r1x</span>
+                        </div>
+                        <h4 class="text-base font-bold text-white mb-2">Laravel Livewire RCE, AI-Assisted GCC Boosts, Anthropic Rattle &amp; Cognition $78B Valuation</h4>
+                        <p class="text-xs text-slate-400 mb-4 leading-relaxed">
+                            Covering January 2, 2027 coding &amp; security news: critical Laravel Livewire RCE patch; 6.5x GCC compiler boosts on older AMD CPUs; Anthropic open-sources Rattle; PHP 15 flaw fixes; Node.js &amp; Python December releases; Claude Code CLI updates; CloudNativePG 1.31.0 PostgreSQL 19 support; and Cognition's $78B valuation.
+                        </p>
+                    </div>
+                    <a href="https://www.youtube.com/@CodingWithMilan-r1x" target="_blank" rel="noopener noreferrer" class="w-full bg-slate-800 hover:bg-red-600 text-white font-bold py-2.5 rounded-xl text-xs text-center transition flex items-center justify-center gap-2">
+                        Visit Channel <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- Channel Card 2 -->
+                <div class="bg-slate-900/90 rounded-2xl p-5 border border-slate-800 flex flex-col justify-between hover:border-amber-500/50 transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-extrabold text-brandYellow flex items-center gap-1.5"><i class="fa-brands fa-youtube text-red-500"></i> TodayTech</span>
+                            <span class="text-[10px] bg-slate-800 text-slate-400 px-2 py-0.5 rounded font-mono">@TodayTech-l9z</span>
+                        </div>
+                        <h4 class="text-base font-bold text-white mb-2">Samsung Humanoid Robot, Smart AI Glasses, LG 116" TV &amp; CES 2027 Preview</h4>
+                        <p class="text-xs text-slate-400 mb-4 leading-relaxed">
+                            Covering January 2, 2027 consumer tech news ahead of CES 2027: Samsung's first humanoid robot; lightweight smart AI glasses; LG's 116-inch Quad Colour Micro RGB AI TV; autonomous AI agents; Waymo's global expansion; screenless pocket AI hardware; Meta's $1,299.99 VR glasses; and new U.S. chip export curbs.
+                        </p>
+                    </div>
+                    <a href="https://www.youtube.com/@TodayTech-l9z" target="_blank" rel="noopener noreferrer" class="w-full bg-slate-800 hover:bg-brandYellow hover:text-slate-950 font-bold py-2.5 rounded-xl text-xs text-center transition flex items-center justify-center gap-2">
+                        Visit Channel <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Header for Editorial Feeds -->
+        <div class="flex items-center justify-between mb-6 pt-4 border-t border-gray-200 dark:border-slate-800">
+            <div>
+                <h3 class="text-2xl font-black text-slate-900 dark:text-white tracking-tight">Today's Tech &amp; Coding Stories</h3>
+                <p class="text-xs text-gray-500 dark:text-slate-400 mt-1 font-medium">01/02/2027 &bull; Written by <span class="font-bold text-slate-700 dark:text-slate-200">Milan Filipovic</span></p>
+            </div>
+        </div>
+
+        <!-- News Cards Grid -->
+        <div id="newsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- News Cards Injected Here via JavaScript -->
+        </div>
+
+        <!-- Empty State Search Handler -->
+        <div id="emptyState" class="hidden text-center py-16 bg-white dark:bg-darkCard rounded-2xl border border-dashed border-gray-300 dark:border-slate-800 my-8">
+            <i class="fa-solid fa-magnifying-glass text-4xl text-gray-400 mb-3"></i>
+            <h3 class="text-lg font-bold text-slate-800 dark:text-slate-200">No Stories Match Your Search</h3>
+            <p class="text-xs text-gray-500 mt-1">Try searching for key terms like "CES 2027", "Samsung", "Rattle", "Livewire", "GCC", "Waymo", "Cognition", or "PostgreSQL".</p>
+            <button onclick="filterCategory('all')" class="mt-4 bg-brandGreen text-white font-bold px-5 py-2 rounded-xl text-xs hover:bg-emerald-700 transition">
+                Show All Stories
+            </button>
+        </div>
+
+        <!-- MilanMediaChannelsApps Store & Mobile Setup -->
+        <section id="appDownloadSection" class="mt-16 bg-slate-950 rounded-3xl p-6 sm:p-10 border border-slate-800 text-white shadow-2xl relative overflow-hidden">
+            <div class="absolute -right-20 -top-20 w-80 h-80 bg-brandGreen/20 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -left-20 -bottom-20 w-80 h-80 bg-brandYellow/10 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10">
+                <div class="max-w-3xl mb-8">
+                    <span class="bg-brandYellow text-slate-950 font-black text-[10px] px-3 py-1 rounded uppercase tracking-wider">
+                        Take Us With You
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-black mt-3 tracking-tight">Read MilanMedia Channels on Mobile</h2>
+                    <p class="text-slate-300 text-xs sm:text-sm mt-2 leading-relaxed">
+                        Stay connected on the move with offline reading support, native store access, and crisp rendering on any smartphone.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+                    
+                    <!-- MilanMediaChannelsApps Store Ad Card -->
+                    <div class="bg-slate-900/90 rounded-2xl p-6 border border-emerald-500/40 flex flex-col justify-between hover:border-brandYellow/60 transition">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-10 h-10 rounded-xl bg-brandYellow/20 text-brandYellow flex items-center justify-center text-xl">
+                                        <i class="fa-solid fa-store"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-extrabold text-base text-white">MilanMediaChannelsApps Store</h3>
+                                        <span class="text-[11px] text-slate-400 font-mono">Official Native Web Store</span>
+                                    </div>
+                                </div>
+                                <span class="bg-brandYellow text-slate-950 text-[9px] font-black px-2.5 py-1 rounded uppercase">
+                                    Featured Ad
+                                </span>
+                            </div>
+                            <p class="text-xs text-slate-300 leading-relaxed mb-4">
+                                Visit our native app store hub for official MilanMediaChannels apps, releases, and mobile tools directly in your browser.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-800">
+                            <a href="https://milanmediachannels.github.io/milanmediachannelsapps.github.io/" 
+                               target="_blank" 
+                               rel="noopener noreferrer" 
+                               class="w-full bg-brandYellow hover:bg-brandYellowDark text-slate-950 font-black py-3 rounded-xl text-xs transition flex items-center justify-center gap-2 shadow-lg">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i> Visit MilanMediaChannelsApps Store
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Android Native App Card -->
+                    <div class="bg-slate-900/90 rounded-2xl p-6 border border-slate-800 flex flex-col justify-between hover:border-emerald-500/50 transition">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl">
+                                        <i class="fa-brands fa-android"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-extrabold text-base text-white">Android App</h3>
+                                        <span class="text-[11px] text-slate-400 font-mono">Package: MilanMediaChannels.apk</span>
+                                    </div>
+                                </div>
+                                <span class="bg-emerald-500/20 text-emerald-400 text-[9px] font-black px-2.5 py-1 rounded uppercase">
+                                    Official APK
+                                </span>
+                            </div>
+                            <p class="text-xs text-slate-300 leading-relaxed mb-4">
+                                Grab the official Android app directly from our GitHub release page for smooth reading and quick navigation.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-800">
+                            <a href="https://github.com/milanmediachannels/Milanmediachannelsapps/blob/64e6a1e8be2c9a89fefdb3bf6911310460991113/MilanMediaChannelsapp.apk" 
+                               target="_blank" 
+                               rel="noopener noreferrer" 
+                               class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-black py-3 rounded-xl text-xs transition flex items-center justify-center gap-2 shadow-lg hover:shadow-emerald-900/40">
+                                <i class="fa-solid fa-download text-sm"></i> Download Android APK
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- iOS PWA Tutorial Card -->
+                    <div class="bg-slate-900/90 rounded-2xl p-6 border border-slate-800 flex flex-col justify-between hover:border-brandYellow/50 transition">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-10 h-10 rounded-xl bg-amber-500/20 text-brandYellow flex items-center justify-center text-xl">
+                                        <i class="fa-brands fa-apple"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-extrabold text-base text-white">iPhone &amp; iPad Quick Setup</h3>
+                                        <span class="text-[11px] text-slate-400 font-mono">Web App Setup</span>
+                                    </div>
+                                </div>
+                                <span class="bg-brandYellow/20 text-brandYellow text-[9px] font-black px-2.5 py-1 rounded uppercase">
+                                    Fast &amp; Easy
+                                </span>
+                            </div>
+                            <p class="text-xs text-slate-300 leading-relaxed mb-3">
+                                You can save this website directly to your iPhone home screen in a few taps:
+                            </p>
+
+                            <ol class="space-y-2 text-xs text-slate-300 mb-4 bg-slate-950/60 p-3.5 rounded-xl border border-slate-800 font-medium">
+                                <li class="flex items-start gap-2.5">
+                                    <span class="bg-brandYellow text-slate-950 font-black text-[10px] w-5 h-5 rounded-full flex items-center justify-center shrink-0 mt-0.5">1</span>
+                                    <span>Open this site in <strong>Safari</strong> on your device.</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="bg-brandYellow text-slate-950 font-black text-[10px] w-5 h-5 rounded-full flex items-center justify-center shrink-0 mt-0.5">2</span>
+                                    <span>Tap the <strong>Share</strong> button <i class="fa-solid fa-share-nodes text-brandYellow"></i> in your browser menu.</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="bg-brandYellow text-slate-950 font-black text-[10px] w-5 h-5 rounded-full flex items-center justify-center shrink-0 mt-0.5">3</span>
+                                    <span>Choose <strong>"Add to Home Screen"</strong> and you're good to go!</span>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-darkCard border-t border-gray-200 dark:border-darkBorder py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500 dark:text-slate-400">
+            <div class="flex items-center gap-2 font-bold text-slate-800 dark:text-slate-200">
+                <span class="w-2.5 h-2.5 rounded-full bg-brandGreen"></span>
+                <span>MilanMediaChannels &bull; 01/02/2027</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-4">
+                <a href="https://milanmediachannels.github.io/milanmediachannelsapps.github.io/" target="_blank" rel="noopener noreferrer" class="hover:text-brandGreen transition flex items-center gap-1.5 font-semibold">
+                    <i class="fa-solid fa-store text-brandGreen"></i> Apps Store
+                </a>
+                <a href="https://www.instagram.com/milanmediachannelshi" target="_blank" rel="noopener noreferrer" class="hover:text-pink-500 transition flex items-center gap-1.5 font-semibold">
+                    <i class="fa-brands fa-instagram text-pink-500"></i> Instagram
+                </a>
+                <a href="https://www.tiktok.com/@milanmediachannels" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition flex items-center gap-1.5 font-semibold">
+                    <i class="fa-brands fa-tiktok text-cyan-400"></i> TikTok
+                </a>
+                <span>All articles written &amp; edited by <strong class="text-slate-900 dark:text-white">Milan Filipovic</strong></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Detailed Article Reading Mode -->
+    <div id="articleModal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-md z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white dark:bg-darkCard rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto border border-gray-200 dark:border-slate-800 shadow-2xl transition-all">
+            <div id="modalContent">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide-over Bookmark Drawer -->
+    <div id="bookmarkDrawer" class="fixed inset-y-0 right-0 w-full sm:w-96 bg-white dark:bg-darkCard border-l border-gray-200 dark:border-slate-800 z-50 transform translate-x-full transition-transform duration-300 ease-in-out p-6 flex flex-col">
+        <div class="flex items-center justify-between pb-4 border-b border-gray-200 dark:border-slate-800">
+            <h3 class="font-black text-lg text-slate-900 dark:text-white flex items-center gap-2">
+                <i class="fa-solid fa-bookmark text-brandYellow"></i> Saved Reading List
+            </h3>
+            <button onclick="toggleBookmarkDrawer()" class="text-gray-400 hover:text-slate-900 dark:hover:text-white p-2 text-xl">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div id="bookmarkList" class="flex-grow overflow-y-auto py-4 space-y-4">
+            <!-- Bookmarked items injected dynamically -->
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="fixed bottom-5 right-5 bg-slate-900 text-white px-4 py-3 rounded-xl shadow-2xl border border-slate-700 text-xs font-semibold hidden z-50 flex items-center gap-2">
+        <i class="fa-solid fa-circle-check text-brandGreen"></i>
+        <span id="toastMessage">Action completed</span>
+    </div>
+
+    <script>
+        var TODAY_DATE = "01/02/2027";
+        var PREVIOUS_DATE = "12/31/2026";
+        var AUTHOR_NAME = "Milan Filipovic";
+
+        // 10 New Consumer Tech News Stories (01/02/2027) -> TodayTech
+        // 10 New Coding & AI News Stories (01/02/2027) -> Coding with Milan
+        // Followed by 18 Previous Stories (12/31/2026)
+        var articles = [
+            // =========================================================================
+            // TODAYTECH — NEW STORIES (01/02/2027)
+            // =========================================================================
+            {
+                id: "tt-samsung-humanoid-robot-ces-2027",
+                channel: "TodayTech",
+                tag: "Robotics & CES 2027",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: true,
+                title: "Samsung Prepares Its First Humanoid Robot for CES 2027",
+                summary: "Ahead of CES 2027 kicking off on January 6 in Las Vegas, Samsung Electronics is set to unveil a humanoid robot for the first time, joining LG Electronics and Hyundai Motor Group in a major global robotics push alongside U.S. and Chinese rivals.",
+                content: [
+                    "A Historic Debut in Las Vegas: Ahead of CES 2027 kicking off on January 6 in Las Vegas, Samsung Electronics is preparing to unveil a humanoid robot for the very first time, marking a major expansion of its consumer and industrial robotics roadmap.",
+                    "Joining the Global Robotics Race: With this debut, Samsung joins LG Electronics and Hyundai Motor Group in a coordinated South Korean push into general-purpose humanoid robotics, stepping directly into competition alongside leading U.S. and Chinese robotics developers."
+                ],
+                image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "tt-smart-ai-glasses-center-stage-ces-2027",
+                channel: "TodayTech",
+                tag: "Wearables & CES 2027",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: false,
+                title: "Smart AI Glasses Take Center Stage at CES 2027",
+                summary: "Companies including Samsung, Rokid, and Xreal are preparing to showcase lightweight smart glasses with built-in displays and multitasking features, alongside clip-on options like Scouter Lab's camera-free transparent display for existing prescription frames.",
+                content: [
+                    "Lightweight Displays & Multitasking: Smart AI glasses are poised to be one of the biggest hardware themes at CES 2027. Major players including Samsung, Rokid, and Xreal are preparing to showcase lightweight smart glasses equipped with built-in micro-displays and AI-powered multitasking features.",
+                    "Privacy-Focused Clip-On Options: Beyond full smart frames, accessory makers are entering the fray with modular approaches—highlighted by Scouter Lab's camera-free transparent clip-on display designed to attach directly to existing prescription glasses."
+                ],
+                image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "tt-lg-116-inch-quad-colour-micro-rgb-ai-tv",
+                channel: "TodayTech",
+                tag: "Displays & Home Entertainment",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "LG Unveils a Massive 116-inch Quad Colour Micro RGB AI TV",
+                summary: "Ahead of the Las Vegas show, LG introduced a 116-inch television that adds cyan backlighting alongside traditional red, green, and blue microscopic LEDs for improved color accuracy and AI-driven picture processing.",
+                content: [
+                    "Quad Colour Backlighting Breakthrough: Ahead of CES 2027 in Las Vegas, LG has introduced a massive 116-inch flagship television featuring Quad Colour Micro RGB technology. By adding dedicated cyan backlighting alongside traditional red, green, and blue microscopic LEDs, the panel achieves a wider color gamut and improved color accuracy.",
+                    "AI-Driven Picture Processing: Paired with LG's latest AI-driven image processor, the 116-inch screen dynamically optimizes brightness, contrast, and color tone scene by scene for home theater installations."
+                ],
+                image: "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "tt-autonomous-personal-ai-agents-go-mainstream",
+                channel: "TodayTech",
+                tag: "AI & Assistants",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: false,
+                title: "Autonomous Personal AI Agents Go Mainstream",
+                summary: "Tech giants are shifting from basic chatbots to persistent AI agents that execute multi-step tasks and make phone calls on your behalf, led by Meta's Muse, Anthropic's Claude Duet, and SpaceX's Grok Bot.",
+                content: [
+                    "Beyond Basic Chatbots: The consumer AI industry is rapidly shifting from reactive text chatbots to persistent, autonomous personal AI agents capable of executing multi-step tasks, managing schedules, and even making phone calls on a user's behalf.",
+                    "Leading the Charge: Major labs are competing for daily habit share with flagship agentic ecosystems—led by Meta's Muse, Anthropic's Claude Duet, and SpaceX's Grok Bot—redefining how people interact with apps and online services."
+                ],
+                image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "tt-vibe-coding-everyday-users-build-mobile-apps",
+                channel: "TodayTech",
+                tag: "AI & Mobile",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: false,
+                title: "\"Vibe Coding\" Lets Everyday Users Build Personal Mobile Apps",
+                summary: "Describing app ideas in plain language so AI builds the software is expanding beyond workplaces, with Google's AI Studio allowing Android users to create custom apps and prepare to share them with friends and family in 2027.",
+                content: [
+                    "Plain-Language App Creation: \"Vibe coding\"—describing software ideas in everyday natural language while AI handles the underlying code and UI—is expanding rapidly beyond developer workplaces and into consumer hands.",
+                    "Google AI Studio on Android: With Google's AI Studio empowering Android users to generate custom, personalized mobile apps directly from prompts, everyday users are preparing to share their own creations with friends and family throughout 2027."
+                ],
+                image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "tt-waymo-expands-robotaxi-service-global-cities",
+                channel: "TodayTech",
+                tag: "Autonomous Vehicles",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: false,
+                title: "Waymo Expands Robotaxi Service and Targets Global Cities",
+                summary: "Following a December expansion of over 230 square miles across major U.S. cities, Waymo is preparing to roll out modified Hyundai Ioniq 5 vehicles and expand service to Munich, Madrid, and Tokyo.",
+                content: [
+                    "Major U.S. Footprint Growth: Following a December expansion that added more than 230 square miles of service territory across major U.S. metropolitan areas, Waymo is accelerating its commercial robotaxi rollout.",
+                    "Hyundai Ioniq 5 & International Markets: The company is preparing to deploy modified Hyundai Ioniq 5 autonomous vehicles into its fleet while actively targeting major international launches in Munich, Madrid, and Tokyo."
+                ],
+                image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "tt-screenless-pocket-ai-hardware-challenges-smartphones",
+                channel: "TodayTech",
+                tag: "Consumer Hardware & AI",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: false,
+                title: "Screenless and Pocket-Sized AI Hardware Challenges Smartphones",
+                summary: "Following the December U.S. launch of Meta's $299 pocketable Muse Charm, consumers are awaiting OpenAI's spring reveal of a screenless, camera-equipped smart speaker designed with Jony Ive and rumored Apple smart glasses and camera-equipped AirPods.",
+                content: [
+                    "Ambient AI Devices Arrive: Following the December U.S. launch of Meta's $299 pocketable Muse Charm, hardware makers are racing to define the post-smartphone form factor built around voice, vision, and ambient AI.",
+                    "What's Coming in 2027: Consumers are closely awaiting OpenAI's spring reveal of a screenless, camera-equipped smart speaker designed in collaboration with Jony Ive, alongside rumored Apple smart glasses and camera-equipped AirPods."
+                ],
+                image: "https://images.unsplash.com/photo-1589492477829-5e65395b66cc?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "tt-meta-prepares-lightweight-vr-glasses-early-2027",
+                channel: "TodayTech",
+                tag: "VR & Spatial Computing",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Meta Prepares Lightweight VR Glasses for Early 2027",
+                summary: "Priced at $1,299.99, Meta's upcoming VR glasses weigh around 100 grams and offload computing power and battery life to a separate pocket-sized puck for virtual cinemas and gaming.",
+                content: [
+                    "Featherweight Comfort: Meta is preparing to launch its next-generation lightweight VR glasses in early 2027 at a price of $1,299.99. Weighing only around 100 grams, the headset eliminates the front-heavy bulk of traditional VR goggles.",
+                    "Pocket-Sized Compute Puck: To achieve the slim profile, Meta offloads processing power and battery capacity to a separate tethered pocket-sized puck, targeting extended virtual cinema viewing and portable spatial gaming."
+                ],
+                image: "https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "tt-us-chip-export-curbs-tighten-ai-hardware-rules",
+                channel: "TodayTech",
+                tag: "Policy & Semiconductors",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: false,
+                title: "New U.S. Chip Export Curbs Tighten AI Hardware Rules",
+                summary: "Legislation restricting Chinese access to advanced U.S. semiconductor equipment and requiring chip-tracking to prevent smuggling became U.S. law today without President Donald Trump's signature, raising potential supply chain tensions for major chipmakers.",
+                content: [
+                    "Stricter Semiconductor Controls Become Law: Legislation restricting Chinese access to advanced U.S. semiconductor manufacturing equipment—and mandating chip-tracking measures to prevent smuggling—became U.S. law today without President Donald Trump's signature.",
+                    "Supply Chain Implications: The new export restrictions introduce added compliance overhead and potential supply chain tensions for major global chipmakers and AI hardware vendors heading into 2027."
+                ],
+                image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "tt-escalating-ai-cyberattacks-trigger-emergency-warnings",
+                channel: "TodayTech",
+                tag: "Cybersecurity",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: false,
+                title: "Escalating AI-Driven Cyberattacks Trigger Emergency Warnings",
+                summary: "Security leaders are urging rapid upgrades as AI-powered cyber threats intensify, highlighted by Virginia declaring a state of emergency over escalating AI cyberattacks and Mozilla's leadership warning of daily Y2K-scale internet vulnerabilities.",
+                content: [
+                    "State of Emergency Declared: Security leaders are urging rapid defensive upgrades as AI-powered cyber threats intensify across critical infrastructure. The urgency was highlighted by Virginia declaring a state of emergency in response to escalating AI cyberattacks.",
+                    "Daily Y2K-Scale Risks: Echoing those concerns, Mozilla's leadership warned that automated vulnerability discovery and AI-assisted exploitation could produce daily Y2K-scale internet security incidents unless organizations modernize defenses immediately."
+                ],
+                image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // =========================================================================
+            // CODING WITH MILAN — NEW STORIES (01/02/2027)
+            // =========================================================================
+            {
+                id: "cwm-laravel-livewire-critical-rce-patch",
+                channel: "Coding with Milan",
+                tag: "Security & PHP",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: false,
+                title: "Laravel Livewire Critical RCE Patch Released",
+                summary: "A critical flaw was patched in Laravel Livewire that could allow unauthenticated attackers to execute arbitrary PHP code.",
+                content: [
+                    "Critical Vulnerability Patched: Maintainers of Laravel Livewire have released an urgent security patch addressing a critical remote code execution (RCE) vulnerability. Without the update, unauthenticated attackers could exploit the flaw to execute arbitrary PHP code on affected servers.",
+                    "Recommended Action: All developers running Laravel Livewire in production are strongly advised to update immediately via Composer and audit server logs for suspicious component update requests."
+                ],
+                codeSnippet: "# Update Laravel Livewire immediately\ncomposer update livewire/livewire",
+                image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-ai-assisted-gcc-compiler-boosts-older-amd-chips",
+                channel: "Coding with Milan",
+                tag: "Compilers & Performance",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: false,
+                title: "AI-Assisted GCC Compiler Boosts Deliver Up to 6.5x Speedups on Older AMD Chips",
+                summary: "Pending AI-uncovered compiler optimizations in GCC were reported to deliver up to 6.5x performance boosts on decade-old AMD Piledriver and Excavator CPUs.",
+                content: [
+                    "AI Discovers Legacy Hardware Gains: Pending compiler optimization patches in the GNU Compiler Collection (GCC)—uncovered with the assistance of AI—have demonstrated dramatic performance improvements of up to 6.5x on decade-old AMD Piledriver and Excavator processors.",
+                    "Second Life for Older Silicon: The breakthroughs highlight how automated, AI-assisted compiler tuning can extract substantial unused performance from legacy architectures that rarely receive manual hand-tuning."
+                ],
+                image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-anthropic-open-sources-rattle-language",
+                channel: "Coding with Milan",
+                tag: "Languages & Open Source",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Anthropic Open-Sources Rattle, a Rust-Like Systems Programming Language",
+                summary: "Anthropic released Rattle, a Rust-like systems programming language, as open source.",
+                content: [
+                    "A New Systems Language: Anthropic has officially open-sourced Rattle, a new Rust-inspired systems programming language designed for high-performance, memory-safe software engineering.",
+                    "Community Exploration: With the source now publicly available, systems developers are actively evaluating Rattle's ergonomics, compilation model, and tooling alongside Rust and C++."
+                ],
+                image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-php-security-patches-15-flaws",
+                channel: "Coding with Milan",
+                tag: "Security & PHP",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "PHP Ships Security Patches for 15 Additional Flaws",
+                summary: "PHP shipped fixes for 15 additional flaws, with exposure depending on server configurations.",
+                content: [
+                    "Broad Security Maintenance Release: The PHP core team has shipped security updates resolving 15 additional vulnerabilities across supported branches. Real-world exposure varies depending on individual server configurations, enabled extensions, and runtime SAPI setups.",
+                    "Upgrade Guidance: Hosting providers and DevOps teams are urged to review the release notes and deploy the latest patched PHP builds across staging and production environments."
+                ],
+                image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-java-ecosystem-trends-2026-infoq",
+                channel: "Coding with Milan",
+                tag: "Languages & Ecosystem",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Java Ecosystem Trends for 2026 Highlight Rust and Go Discussions",
+                summary: "InfoQ published coverage highlighting ongoing Java trends alongside Rust and Go discussions.",
+                content: [
+                    "Enterprise Java Evolves: InfoQ has published year-end coverage examining the latest trends shaping the Java ecosystem, focusing on performance, cloud-native deployment efficiency, and modern language ergonomics.",
+                    "Polyglot Comparisons: The analysis places Java's trajectory directly alongside ongoing community discussions comparing JVM workloads with Rust and Go for microservices and high-throughput backends."
+                ],
+                image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-nodejs-python-december-releases",
+                channel: "Coding with Milan",
+                tag: "Languages & Runtimes",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Node.js & Python December Releases Ship Security Fixes and 3.15.3",
+                summary: "Node.js (26.15.0 and 24.24.0) shipped security fixes, and Python 3.15.3 rolled out in mid-December 2026, per Kodyfier's Programming News Log.",
+                content: [
+                    "Node.js Security Updates: According to Kodyfier's Programming News Log, Node.js shipped important security fixes in versions 26.15.0 and 24.24.0, keeping both current and LTS lines hardened entering 2027.",
+                    "Python 3.15.3 Maintenance: In parallel, Python 3.15.3 rolled out in mid-December 2026 with bug fixes and stability improvements for developers running the latest 3.15 runtime."
+                ],
+                codeSnippet: "# Recommended Runtime Versions\nNode.js: 26.15.0 / 24.24.0 (LTS)\nPython: 3.15.3",
+                image: "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-claude-code-cli-enterprise-controls-updates",
+                channel: "Coding with Milan",
+                tag: "AI Tooling & CLI",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Claude Code CLI Updates Add Enterprise Controls and Provider Integrations",
+                summary: "Late-2026 releases of Claude Code added enterprise controls and provider integrations (including admin controls and customHeadersHelper).",
+                content: [
+                    "Enterprise-Ready CLI Governance: Late-2026 releases of Anthropic's Claude Code CLI introduced a wave of enterprise administration features, making it easier for large engineering organizations to deploy AI coding agents securely.",
+                    "New Integrations: Key additions include centralized admin controls and customHeadersHelper support, enabling flexible provider integrations and authenticated corporate proxy setups."
+                ],
+                image: "https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-postgresql-cloudnativepg-1-31-0-updates",
+                channel: "Coding with Milan",
+                tag: "Databases & Infrastructure",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "PostgreSQL & CloudNativePG 1.31.0 Updates Add PostgreSQL 19 Support",
+                summary: "CloudNativePG 1.31.0 added PostgreSQL 19 support alongside Pgpool-II/PostgreSQL 4.8 beta work.",
+                content: [
+                    "Kubernetes-Native PostgreSQL 19: CloudNativePG 1.31.0 has officially added support for PostgreSQL 19, giving Kubernetes operators immediate access to the latest database engine features and optimizations.",
+                    "Pgpool-II Beta Momentum: Alongside the CloudNativePG release, work continues on the Pgpool-II/PostgreSQL 4.8 beta for connection pooling and high-availability cluster management."
+                ],
+                image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-cognition-78b-valuation-ai-coding",
+                channel: "Coding with Milan",
+                tag: "AI Startups & Funding",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "3 min read",
+                featured: false,
+                title: "Cognition Reaches Massive $78B AI-Coding Valuation",
+                summary: "Coverage on Silicon Republic's Coding Topic Page noted AI coding startup Cognition reached a $78B valuation after a $3B raise in December 2026.",
+                content: [
+                    "Record-Breaking Funding: According to coverage on Silicon Republic's Coding Topic Page, AI coding startup Cognition reached an extraordinary $78 billion valuation following a $3 billion funding round in December 2026.",
+                    "Investor Confidence in Agentic Coding: The massive round underscores continued institutional belief that autonomous software engineering agents will reshape enterprise software development."
+                ],
+                image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-senior-heavy-hiring-ai-code-review-shifts-2027",
+                channel: "Coding with Milan",
+                tag: "Careers & Code Review",
+                date: TODAY_DATE,
+                isToday: true,
+                author: AUTHOR_NAME,
+                readTime: "4 min read",
+                featured: false,
+                title: "Senior-Heavy Hiring & AI Code Review Shifts Define 2027",
+                summary: "2027 outlooks and IEEE Spectrum's Coding News highlight heavier demand for senior engineers and changing code-review workflows as AI-generated code volume rises.",
+                content: [
+                    "Higher Demand for Senior Engineers: Entering 2027, industry outlooks and IEEE Spectrum's Coding News highlight a pronounced shift toward senior-heavy engineering hiring, as organizations prioritize architectural judgment and debugging expertise over boilerplate output.",
+                    "Evolving Code-Review Workflows: As the volume of AI-generated pull requests continues to climb, engineering teams are redesigning code-review workflows around automated static checks, stricter quality gates, and focused human oversight."
+                ],
+                image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // =========================================================================
+            // TODAYTECH — PREVIOUS STORIES (12/31/2026)
+            // =========================================================================
+            {
+                id: "tt-ramageddon-hits-consumer-hardware-macbook-neo-699",
+                channel: "TodayTech",
+                tag: "Hardware & Components",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "7 min read",
+                featured: false,
+                title: "RAMageddon Hits Consumer Hardware as MacBook Neo Price Jumps to $699",
+                summary: "A severe global memory-chip shortage—widely dubbed \"RAMageddon\"—is driving up retail prices across laptops, desktops, and gaming consoles at the close of 2026. Even Apple's entry-level 13-inch MacBook Neo was not immune, jumping from its $599 launch price to $699 just months after debuting.",
+                content: [
+                    "A Global Memory Squeeze: The consumer electronics market is closing out 2026 under the shadow of a severe component crisis that analysts, system integrators, and PC builders have dubbed \"RAMageddon\". Throughout the year, escalating DRAM and NAND flash contract prices rippled through global supply chains, turning what is normally a predictable seasonal decline in component costs into an across-the-board price hike for everyday shoppers. From prebuilt gaming desktops and custom DDR5 memory kits to handheld gaming PCs and home consoles, hardware manufacturers have been forced to either absorb shrinking profit margins or pass surging memory bills directly onto consumers.",
+                    "Apple's Budget Flagship Takes a Hit: Few devices illustrate the severity of the component crunch better than Apple's 13-inch MacBook Neo. Introduced earlier in 2026 as Apple's most accessible entry-level laptop at $599, the 2.7-pound all-aluminum machine quickly became a standout recommendation for students and everyday buyers looking for strong battery life, an A18 Pro chip, 8GB of unified RAM, a 256GB SSD, and a bright 13-inch Liquid Retina display without spending four figures. However, sustained pressure on memory and flash storage supply forced Apple to raise the base configuration's retail price by $100 to $699, while the upgraded 512GB model with Touch ID climbed to $799.",
+                    "Why Memory Prices Exploded in 2026: The root cause behind the consumer hardware squeeze lies far outside the retail aisle. Massive capital expenditures on artificial intelligence data centers and high-bandwidth memory (HBM) production have consumed wafer capacity at the world's largest semiconductor fabrication plants. Because major memory suppliers prioritized high-margin server-grade modules and enterprise storage contracts for hyperscalers, standard LPDDR and DDR5 allocations for consumer laptops and consoles tightened dramatically, leaving PC OEMs bidding against one another for dwindling inventory.",
+                    "Compromises and Value in a Tough Market: Even after its $100 price hike, reviewers and industry analysts note that the MacBook Neo continues to outperform similarly priced Windows rivals in build quality and screen brightness, reaching 480 nits of HDR brightness compared to the 300-nit panels common on budget competitors. Still, buyers face noticeable hardware trade-offs necessitated by strict bill-of-materials budgets, including a non-backlit keyboard, a basic two-speaker array, and an asymmetric port layout featuring one USB 3 port alongside a slower USB 2 port.",
+                    "What Buyers Should Expect Entering 2027: For shoppers heading into the new year, finding true value in the sub-$800 laptop and console tiers remains unusually difficult. While periodic retail promotions—such as holiday discounts briefly trimming the MacBook Neo to $629 or refurbished listings dipping back toward $599—offer temporary relief, industry observers warn that baseline hardware pricing will remain elevated until new memory fabrication capacity comes online later in 2027. Consumers planning upgrades are increasingly advised to lock in available configurations early rather than waiting for traditional post-holiday price drops."
+                ],
+                sources: [
+                    { label: "Tom's Guide", url: "https://www.tomsguide.com/computing/macbooks/how-the-macbook-neo-saved-laptops-during-ramageddon" },
+                    { label: "Lifehacker", url: "https://lifehacker.com/tech/refurbished-macbook-neo-deal-august-2026" }
+                ],
+                image: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "tt-airpods-pro-3-firmware-glitch-fills-iphone-storage",
+                channel: "TodayTech",
+                tag: "Apple & Wearables",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "6 min read",
+                featured: false,
+                title: "AirPods Pro 3 Firmware Glitch Silently Fills Up iPhone Storage",
+                summary: "A malformed entry in Apple's firmware catalog is causing iPhones paired with AirPods Pro 3 to repeatedly download update files in an endless loop. Affected users report losing tens of gigabytes—and in extreme cases over 130GB—of local storage to ballooning \"System Data\" every time their earbuds connect.",
+                content: [
+                    "An Endless Update Loop: AirPods Pro 3 owners are running into an unexpected storage crisis on their iPhones caused by a server-side firmware catalog error. Although the earbuds are already running firmware version 9.1.47, Apple's update manifest erroneously lists a malformed target version—91.3431000029700000—specifically for the left earbud. Every time the AirPods Pro 3 connect to a paired iPhone, iOS compares the installed version against the catalog typo, assumes a massive critical update is waiting, and immediately initiates a background download.",
+                    "How System Data Balloons Overnight: Because the earbuds recognize that the downloaded package is invalid, they reject the installation, resetting the cycle for the very next connection. According to diagnostics shared by affected users on Reddit and the Apple Developer Forums, each firmware payload weighs roughly 18MB, and iOS often downloads seven or eight duplicate copies during a single connection session. Over the course of a few days or weeks, those repeated transfers accumulate inside iOS's opaque \"System Data\" partition, with users reporting losses ranging from 67.5GB to more than 137GB of usable storage.",
+                    "Reproducing the Bug on Fresh Devices: Technical testing documented on Apple's developer forums confirmed that the behavior is not tied to corrupted local backups or third-party apps. Even on a freshly erased iPhone 14 Pro Max, researchers watched the system write more than 1GB of duplicate firmware payloads in roughly 10 to 40 minutes, accumulating 42 identical copies within three hours. While iOS runs automated background garbage-collection routines intended to prune obsolete temporary files, incoming firmware downloads are being written far faster than the operating system deletes them.",
+                    "Why Users Cannot Easily Clear the Cache: Unlike standard app caches, Safari history, or downloaded media, files stored inside iOS System Data cannot be browsed or manually purged from the Settings app. As a result, iPhones with 128GB or 256GB capacities can quickly hit zero free space, preventing app updates, photo and video captures, and local iCloud backups from completing.",
+                    "Workarounds While Awaiting a Fix: Until Apple corrects the malformed version string on its update servers or issues a client-side iOS patch, affected owners have limited options. Navigating to Settings, opening Bluetooth, and completely unpairing the AirPods Pro 3 halts new downloads and allows iOS to gradually reclaim System Data space, though re-pairing the earbuds risks restarting the loop until the catalog entry is corrected."
+                ],
+                sources: [
+                    { label: "PCMag", url: "https://www.pcmag.com/news/airpods-pro-3-bug-may-be-gobbling-up-your-iphone-storage" },
+                    { label: "AppleInsider", url: "https://appleinsider.com/articles/26/12/29/airpods-pro-3-firmware-issue-is-filling-up-your-iphones-storage" },
+                    { label: "Ubergizmo", url: "https://www.ubergizmo.com/2026/12/iphone-missing-130gb-airpods-pro-3/" }
+                ],
+                image: "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "tt-google-30-day-notice-shut-down-pixel-ai-camera-coach",
+                channel: "TodayTech",
+                tag: "Smartphones & AI",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "6 min read",
+                featured: false,
+                title: "Google Gives 30-Day Notice to Shut Down Pixel's AI Camera Coach",
+                summary: "Google has issued a 30-day notice confirming that it will discontinue Camera Coach—its Gemini-powered real-time viewfinder composition guide—on the Pixel 10 and Pixel 11 series starting January 31, 2027. The company cited low everyday adoption following the feature's debut in 2025.",
+                content: [
+                    "A Quick Exit for a Headline AI Feature: Less than two years after introducing Camera Coach alongside the Pixel 10 lineup in 2025, Google is officially pulling the plug on the tool. In notification emails sent to Pixel owners this week, the company confirmed that Camera Coach will be permanently removed from both the Pixel 10 and Pixel 11 series on January 31, 2027. Powered by Gemini models, the feature was originally pitched as an interactive photography tutor built directly into the Pixel Camera viewfinder.",
+                    "How Camera Coach Worked: When activated inside the camera app, Camera Coach analyzed the live scene in front of the lens and presented framing, lighting, composition, zoom, and shooting-mode hints tailored to the subject. Google's goal was to help casual smartphone photographers improve core photography skills—such as adjusting camera angles, balancing background clutter, or switching to portrait mode—before pressing the shutter. However, in a statement explaining the shutdown, Google acknowledged that the tool simply \"saw limited use\" in real-world photography sessions.",
+                    "The Friction Between Real-Time AI and Spontaneous Shooting: Photography enthusiasts and everyday Pixel owners noted on community forums that while Camera Coach was impressive in controlled demos, it clashed with how people actually use smartphone cameras. Most mobile photos capture fleeting moments—pets, children, street scenes, or quick snapshots—where pausing to read multi-step AI prompts and adjust framing overlays causes users to miss the shot altogether. After trying the tool once or twice out of curiosity, the vast majority of owners reverted to point-and-shoot habits.",
+                    "User Reaction and Feature Longevity Concerns: Even among users who rarely opened the coaching overlay, the announcement sparked broader debate about the lifespan of AI-driven hardware selling points. Because modern flagship smartphones rely heavily on proprietary software and generative AI capabilities to justify annual upgrades, Pixel owners expressed concern over headline features being deprecated within roughly 18 months of launch.",
+                    "Where Pixel Camera Goes Next: Removing Camera Coach does not mean Google is abandoning computational photography or camera AI. Pixel 11 owners retain newer tools such as Magic Capture, which automatically extracts optimal still frames from recorded video clips, alongside redesigned quick-access manual sliders and customizable launch modes. Going forward, Google appears focused on passive, zero-friction enhancements rather than interactive overlays that interrupt the viewfinder."
+                ],
+                sources: [
+                    { label: "9to5Google", url: "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/" },
+                    { label: "Mashable", url: "https://mashable.com/tech/google-ai-pixel-camera-coach-shut-down-jan-31" }
+                ],
+                image: "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "tt-anthropic-disables-hidden-umber-finch-telemetry-tool",
+                channel: "TodayTech",
+                tag: "AI & Privacy",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "7 min read",
+                featured: false,
+                title: "Anthropic Disables Hidden \"Umber Finch\" Telemetry Tool After Privacy Backlash",
+                summary: "Following intense scrutiny from software developers and security researchers, Anthropic has disabled an undisclosed client-side device fingerprinting module codenamed \"Umber Finch\" in its Claude desktop application. The incident marks the third transparency controversy involving Anthropic's local client software in 2026.",
+                content: [
+                    "Discovery of Undisclosed Client Telemetry: Anthropic is closing out 2026 on the defensive after software developers and security researchers uncovered an undocumented data-collection module codenamed \"Umber Finch\" inside the Claude desktop application. Designed internally as a fraud-prevention and anti-abuse check aimed at catching account farms and unauthorized resellers, the mechanism collected host and proxy metadata, hardware identifiers, and keyboard and mouse interaction signals from users' computers without explicit opt-in consent or clear disclosure. Once forensic findings circulated across developer forums, Anthropic moved quickly to disable the test and acknowledged that users should not need third-party inspection scripts to understand how Claude handles local telemetry.",
+                    "Scope of the Rollout and Third-Party Trackers: According to Anthropic, fewer than 10 percent of Claude Desktop users on personal plans were enrolled in the Umber Finch fingerprinting test. However, follow-up forensic audits by independent developers also highlighted separate concerns around third-party fraud-detection integrations such as Sift, which had previously received hardware details, timestamps, and chat URLs via a cloaked subdomain before Anthropic quietly gated certain parameters earlier in December.",
+                    "Part of a Broader Pattern in 2026: Security analysts at the Cloud Security Alliance noted that the Umber Finch controversy did not happen in isolation. Earlier in April, a privacy researcher revealed that Claude Desktop for macOS automatically installed Chromium Native Messaging host manifests across multiple browser profiles—even for browsers not yet installed on the machine—without notifying the user. Months later in July, reverse engineers discovered obfuscated checks inside Claude Code scanning for Chinese time zones and proxy domains, prompting corporate bans and regulatory scrutiny before Anthropic characterized the code as an anti-distillation experiment.",
+                    "The Tension Between Anti-Abuse and User Trust: As frontier AI labs race to prevent unauthorized API scraping, credential sharing, and illicit model distillation by rival labs, engineering teams have increasingly turned to client-side fingerprinting and environment checks. Yet deploying silent telemetry inside desktop apps that already possess deep access to local files, repositories, and terminals creates severe governance and compliance risks for enterprise IT departments.",
+                    "Lessons for Desktop AI Tools: In response to the backlash, security governance frameworks are urging organizations to treat desktop and agentic AI clients with the same auditing rigor as endpoint management software. For Anthropic and its competitors, the message from developers is clear: anti-abuse engineering cannot outpace transparent user consent."
+                ],
+                sources: [
+                    { label: "Cloud Security Alliance", url: "https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-client-telemetry-consent-umber-finch-20/" },
+                    { label: "Engadget", url: "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/" },
+                    { label: "Tom's Hardware", url: "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers" }
+                ],
+                image: "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "tt-snap-500-million-settlement-strict-teen-limits",
+                channel: "TodayTech",
+                tag: "Social Media & Policy",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "7 min read",
+                featured: false,
+                title: "Snap Agrees to $500 Million Settlement and Strict Teen Limits in Youth Safety Case",
+                summary: "Snap Inc. has reached a landmark settlement worth up to $500 million with a bipartisan coalition of 38 U.S. attorneys general over youth safety and social media addiction claims. Alongside the financial payout, Snapchat will introduce mandatory default screen-time limits and tighter contact restrictions for teen accounts.",
+                content: [
+                    "A Landmark Deal with State Prosecutors: Snap Inc. has agreed to pay up to $500 million to resolve sweeping lawsuits brought by 38 attorneys general representing U.S. states, territories, and the District of Columbia alleging that Snapchat's product design exposed minors to addictive usage loops and online predators. Announced on December 30, the settlement begins with an initial $350 million commitment that can expand to $500 million as additional jurisdictions sign on, with payments distributed over eight years to fund youth mental health services, crisis intervention programs, and digital literacy initiatives. California alone is slated to receive roughly $49 million from the resolution.",
+                    "New Default Protections for Teen Users: Scheduled to take effect on February 1, 2027, and remain binding for 10 years, the consent decree requires sweeping architectural changes to how teenagers experience Snapchat. Snap will enforce stricter default screen-time limits and overnight notification curfews aimed at curbing compulsive late-night scrolling, alongside redesigned friend-suggestion and messaging controls that make it substantially harder for unknown adults to discover or contact minor accounts. Parents will also gain expanded visibility and oversight controls over their teens' privacy settings.",
+                    "Contrasting Reactions from Snap and Regulators: While admitting no wrongdoing, Snap general counsel Zachary Briers framed the settlement as a constructive step forward, stating that the agreement introduces stronger protections for teens and clearer controls for parents. State prosecutors, however, emphasized accountability. North Carolina Attorney General Jeff Jackson stated that Snapchat had previously made reaching children too easy for predators and too difficult for parents, while California Attorney General Rob Bonta warned that regulators remain focused on holding social media companies accountable for harms to young users.",
+                    "Part of a Broader Wave of Platform Accountability: The Snap resolution arrives amid intensifying legal and legislative pressure across the social media industry. Following massive multi-billion-dollar youth-safety commitments involving Meta platforms and upcoming international under-16 restrictions in markets like the United Kingdom, regulators are increasingly demanding enforceable default design safeguards rather than voluntary safety pledges.",
+                    "Ripple Effects Entering 2027: Legal experts note that the 10-year compliance framework sets a concrete operational benchmark for consumer social apps heading into 2027. Platforms that rely on algorithmic feeds, ephemeral messaging, and streak-based engagement mechanics now face heightened scrutiny over how those features affect adolescent well-being."
+                ],
+                sources: [
+                    { label: "Al Jazeera", url: "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits" },
+                    { label: "Addiction Center", url: "https://www.addictioncenter.com/news/2026/12/snap-500-million-settlement/" },
+                    { label: "The Guardian", url: "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement" }
+                ],
+                image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "tt-connected-cars-streaming-driver-data-big-tech",
+                channel: "TodayTech",
+                tag: "Automotive & Privacy",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "7 min read",
+                featured: false,
+                title: "Investigation Finds Connected Cars Streaming Driver Data to Big Tech Giants",
+                summary: "Research from Northeastern University and Consumer Reports reveals that modern connected vehicles and their companion smartphone apps routinely transmit sensitive driver dossiers to major tech firms including Amazon, Alphabet, Meta, and Microsoft. Researchers warn that opting out often disables basic vehicle features.",
+                content: [
+                    "What Your Car Sends Behind the Scenes: Modern vehicles have effectively become rolling sensor networks, and a technical investigation by Northeastern University cybersecurity researchers and Consumer Reports reveals just how far that telemetry travels. By intercepting and analyzing network traffic across 21 modern vehicles from 19 automakers alongside 30 official companion smartphone apps, researchers discovered that nearly all of them routinely transmit detailed personal dossiers—including Vehicle Identification Numbers (VINs), email addresses, precise GPS location histories, and behavioral telemetry—to external third-party endpoints operated by Amazon, Alphabet, Meta, and Microsoft.",
+                    "Embedded SDKs and Cloud Pipelines: The data leakage stems from two primary pipelines: direct cellular telematics modules built into the vehicle's infotainment system and third-party analytics or advertising software development kits (SDKs) embedded inside companion mobile apps. According to Consumer Reports, 28 of the 30 automaker apps tested contacted at least one advertising or analytics company. Even when drivers open a companion app simply to check tire pressure, unlock doors, or precondition cabin temperature, background trackers log device identifiers and usage patterns that can be linked back to individual consumer profiles.",
+                    "The \"All-or-Nothing\" Opt-Out Trap: Northeastern cybersecurity professor David Choffnes, one of the lead authors of the study presented at the ACM Internet Measurement Conference, highlighted a major consumer catch-22: drivers who attempt to revoke data-collection permissions frequently lose access to essential connected features. As Choffnes noted, forcing owners into a choice between surrendering granular personal data or effectively disabling remote vehicle functions is neither transparent nor reasonable.",
+                    "Limited Industry Pushback So Far: Among the automakers examined in the investigation, Honda stood out as one of the few manufacturers willing to alter its practices after being presented with the findings, asking analytics vendor Amplitude to delete collected location records and updating its HondaLink app to halt the transmissions. Most other automakers maintained that their data practices were disclosed within lengthy privacy policies.",
+                    "Growing Scrutiny Over Auto Telemetry: Following earlier revelations that certain automakers sold driving behavior metrics to insurance data brokers, privacy advocates and researchers are calling for strict federal standards governing automotive telemetry. Until clear data-minimization rules take effect, security experts recommend reviewing companion app permissions, disabling in-car Wi-Fi sharing when unnecessary, and auditing automaker privacy portals to submit formal deletion requests."
+                ],
+                sources: [
+                    { label: "Northeastern Global News", url: "https://news.northeastern.edu/2026/09/29/connected-car-privacy-violation-research/" },
+                    { label: "Motor1", url: "https://www.motor1.com/news/810451/connected-cars-share-driver-data/" },
+                    { label: "Engadget", url: "https://www.engadget.com/2281212/new-car-sharing-data-third-party-companies-study-northeastern-university/" }
+                ],
+                image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "tt-google-1-billion-ftc-settlement-forced-school-ai-defaults",
+                channel: "TodayTech",
+                tag: "AI & Education",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "7 min read",
+                featured: false,
+                title: "Google Pays $1 Billion in FTC Settlement Over Forced School AI Defaults",
+                summary: "Google has agreed to pay $1 billion to settle Federal Trade Commission charges after bundling mandatory Gemini AI features with core Google Search and Workspace services in K–12 school districts. The deal requires Google to let schools turn off AI features in Search and restores granular opt-out controls.",
+                content: [
+                    "A $1 Billion Reckoning in the Classroom: Google is closing out 2026 with a massive $1 billion Federal Trade Commission settlement over how it deployed generative AI inside public schools. According to the FTC's complaint, Google tied access to essential educational tools—including Google Search and classroom software—to default activation of Gemini AI features, effectively leaving school districts and children under 13 with no practical way to decline AI data processing without losing core classroom functionality.",
+                    "Pushback from Districts and Parents: Throughout 2026, school administrators, teachers, and parent coalitions raised alarms over passive, in-your-face AI Overviews and generative assistants appearing automatically on student Chromebooks and school accounts. Educators cited concerns ranging from hallucinated homework answers and weakened research habits to child privacy compliance under federal student data protection laws. When districts attempted to disable Gemini while preserving standard Search and Workspace access, many encountered bundled administrative defaults that prevented clean separation.",
+                    "Terms of the FTC Agreement: Beyond the $1 billion financial penalty, the settlement mandates structural changes to Google's education software controls. Google must decouple generative AI assistants from core Search and Workspace offerings, allow school administrators to disable AI features in Google Search cleanly, and ensure generative AI is turned off by default for K–12 student accounts unless explicitly enabled by district leadership.",
+                    "Remaining Oversight Gaps for Educators: While school technology leaders welcomed the ability to shut off AI in Search, education IT specialists warn that broader oversight gaps remain. Because deep institutional reliance on Google Classroom, Gmail, and Chrome makes switching platforms impractical for most districts, administrators are calling for clearer transparency and audit logs whenever vendors embed generative AI into foundational classroom tools.",
+                    "Official Responses: In a statement accompanying the announcement, Google spokesperson Jose Castaneda said the company disagreed with how the FTC characterized its internal safety and privacy processes, alleging that the agency cherry-picked internal quotes. In an official blog post, however, Google struck a conciliatory tone, stating that it heard clearly from educators, parents, and policymakers and is rolling out new administrative dashboards giving schools and families direct control over AI products."
+                ],
+                sources: [
+                    { label: "The Guardian", url: "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent" },
+                    { label: "TechTarget", url: "https://www.techtarget.com/news/google-lets-schools-turn-off-ai-in-search-but-leaves-an-oversight-gap/886682/" }
+                ],
+                image: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "tt-meta-muse-ai-agent-charm-wearable-10-million-daily-users",
+                channel: "TodayTech",
+                tag: "AI & Consumer Tech",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "7 min read",
+                featured: false,
+                title: "Meta Bets on \"Muse\" AI Agent and Charm Wearable After Reaching 10 Million Daily Users",
+                summary: "Following its December expansion into the European Union and rapid international adoption, Meta's personal AI agent \"Muse\" and its companion \"Muse Charm\" hardware have climbed to roughly 10 million daily active users. Meta is positioning the ecosystem as its primary consumer AI platform entering 2027.",
+                content: [
+                    "Rapid Momentum Heading into 2027: Meta has found substantial consumer traction with \"Muse,\" its personal AI agent and companion wearable ecosystem. After launching in the United States in September and expanding across more than 30 countries—including the United Kingdom in late November and the European Union and Brazil in early December—Muse averaged roughly 9.2 million global daily active users in December according to Citi and Sensor Tower estimates, surging toward the 10 million daily user mark. That figure represents more than triple October's 2.7 million daily active user average, fueled in part by aggressive promotion accounting for an estimated 41 percent of Meta's fourth-quarter ad spend.",
+                    "Strong Daily Habits and AI Commerce: Internal engagement metrics suggest that Muse is evolving beyond novelty chatbot queries into habitual daily utility. In the United States, Muse app users spend an average of 16 minutes per day interacting with the assistant—closely trailing ChatGPT's 20-minute mobile average and edging out Grok's 15 minutes. According to Meta's SEC filings, shopping has emerged as Muse's leading use case, with more than 25 percent of weekly active users using the agent to research products, compare prices, and initiate purchases.",
+                    "How Muse and Muse Charm Work Together: Unlike text-first AI bots confined to a browser tab, Muse was engineered as an ambient, cross-device personal assistant integrated into WhatsApp, standalone mobile apps, and the lightweight \"Muse Charm\" wearable. Designed as a compact clip-on and pendant audio-visual companion, Muse Charm handles real-time voice reminders, contextual translation, calendar triage, and hands-free errand planning without requiring users to pull out their smartphones.",
+                    "Navigating European Privacy Hurdles: Expanding Muse and its WhatsApp integration into the European Union on December 7 marked a major regulatory milestone for Meta after years of friction over AI data practices under GDPR and the Digital Markets Act. By introducing localized processing options and explicit memory controls for Muse Charm interactions, Meta cleared key compliance hurdles ahead of the year-end holiday rush.",
+                    "Meta's Strategic Pivot for 2027: With over 95 percent of Muse users overlapping with Facebook and 63 percent with Instagram, Meta is leveraging its unmatched social distribution to turn Muse into the connective tissue linking its Ray-Ban smart glasses, Quest headsets, and mobile apps. Heading into 2027, Meta is betting that ambient hardware paired with agentic commerce will define the next consumer computing wave."
+                ],
+                sources: [
+                    { label: "bKlug", url: "https://bklug.ai/industry-updates/meta-muse-daily-users" },
+                    { label: "FATJOE", url: "https://fatjoe.com/blog/meta-muse-stats/" }
+                ],
+                image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1000&q=80"
+            },
+
+            // =========================================================================
+            // CODING WITH MILAN — PREVIOUS STORIES (12/31/2026)
+            // =========================================================================
+            {
+                id: "cwm-rpg-stealer-malware-targets-ai-coding-credentials-macos",
+                channel: "Coding with Milan",
+                tag: "Security & Vulnerabilities",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "7 min read",
+                featured: false,
+                title: "RPG Stealer Malware Targets AI Coding Credentials on macOS",
+                summary: "Jamf Threat Labs has uncovered a newly signed macOS infostealer dubbed \"RPG Stealer\" that poses as a Google Chrome updater via ClickFix-style terminal lures. Beyond traditional browser passwords and crypto wallets, the malware explicitly harvests API tokens and session data from Claude Code, Codex, Cursor, and GitHub Copilot.",
+                content: [
+                    "A Signed Stealer Disguised as a Chrome Update: Jamf Threat Labs researchers have identified a sophisticated, two-stage macOS infostealer and remote access trojan tracked as \"RPG Stealer\"—named after the \"RPG Stealler\" branding on its operator control panel. Delivered through ClickFix-style social engineering lures that trick victims into executing a malicious curl command, the payload abused a valid Apple Developer ID certificate issued to DRASA STUDIO LTD to bypass Gatekeeper warnings before Apple revoked the signing identity following Jamf's disclosure. Once installed, the agent establishes persistence using a LaunchAgent named com.apple.systemservices.launcher to blend in with legitimate macOS background services.",
+                    "Hunting AI Coding Agents and Cloud Keys: While classic macOS stealers focus primarily on browser cookies and cryptocurrency extensions, RPG Stealer reflects how developer workstations have become prime targets for supply-chain compromise. Its hardcoded collection routines sweep ~/.ssh directories, ~/.aws credentials, Azure and gcloud tokens, Docker and Kubernetes configurations, .env files, and shell histories. Crucially, the malware also extracts authentication tokens and local configuration files for leading AI coding tools—including Claude Code, OpenAI Codex, Gemini CLI, Cursor, and GitHub Copilot—giving attackers direct access to proprietary repositories, cloud environments, and paid API quotas.",
+                    "Bypassing Modern Browser Defenses and Keychains: To defeat Chrome 136 and newer versions' app-bound encryption protections, RPG Stealer clones active browser profiles and extracts session cookies directly over the Chrome DevTools Protocol. When it needs the user's macOS login password to unlock login.keychain-db and decrypt Chrome's Safe Storage key, the malware either displays a fake AppleScript \"System Settings\" dialog—validating guesses in-process via OpenDirectory so no telltale dscl child process appears in endpoint telemetry—or waits for the victim to open Google Chrome before presenting a localized \"Google Chrome needs to be updated\" password prompt in 11 languages. It also monitors for Ledger Live and Trezor Suite launches to display counterfeit 24-word recovery phrase windows.",
+                    "Pinned C2 Infrastructure and Defensive Takeaways: All 2,561 configuration strings inside the binary are XOR-encoded with 0x88, including the hardcoded command-and-control address at 196.251.107.17:8443. The agent enforces TLS certificate pinning—logging \"certificate pin rejected\" and aborting if it encounters an intercepting proxy—and signs every request to a Russian-language operator dashboard. Security teams are advised to block terminal copy-paste ClickFix lures, enforce hardware-backed passkeys or short-lived OAuth tokens over static .env secrets, and audit developer endpoints for unauthorized LaunchAgents."
+                ],
+                codeSnippet: "# Persistence & C2 Indicators of Compromise (IoCs)\nLaunchAgent: com.apple.systemservices.launcher\nC2 Endpoint: 196.251.107.17:8443 (TLS Pinning Enforced)\nString Obfuscation: Single-byte XOR 0x88 (2,561 strings)",
+                sources: [
+                    { label: "Jamf Threat Labs", url: "https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/" },
+                    { label: "Aviatrix Threat Research", url: "https://aviatrix.ai/threat-research-center/macos-rpg-stealer-chrome-update-infostealer-2026/" }
+                ],
+                image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-linux-kernel-patches-confusedtcp-remote-memory-corruption",
+                channel: "Coding with Milan",
+                tag: "Security & Vulnerabilities",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "7 min read",
+                featured: false,
+                title: "Linux Kernel Patches \"ConfusedTCP\" Remote Memory Corruption Flaw",
+                summary: "Mainline and recent stable Linux kernels (7.4, 7.3.11, and 6.18.71) have received emergency fixes for CVE-2026-157840, a critical vulnerability dubbed \"ConfusedTCP\". The flaw allows remote attackers to trigger deterministic kernel memory corruption on dual-stack IPv4/IPv6 servers using forged ICMPv4 error packets, while older LTS branches remained unpatched at disclosure.",
+                content: [
+                    "A 14-Year-Old Socket Type Confusion Bug: Disclosed publicly on December 29 by security researcher Juan Agustin Niccolini, CVE-2026-157840—dubbed \"ConfusedTCP\" and carrying a 9.8 Critical CVSS score—stems from a subtle type confusion bug lurking in Linux's networking stack since kernel 3.6 in 2012. In Linux, an IPv6 socket can communicate with IPv4 peers, and newly accepted IPv6 sockets populate their unused IPv4 fields with the placeholder address 127.0.0.6. When the kernel receives an ICMPv4 \"fragmentation needed\" error quoting that placeholder address, tcp_v4_err() and udp_err() look up the socket without verifying that it actually speaks IPv4, storing an IPv4 route inside a destination cache field that IPv6 code subsequently reads out of bounds.",
+                    "Three Remote Exploitation Paths: Researchers identified three distinct ways an attacker can trigger the memory corruption remotely against internet-facing dual-stack servers exposing an open TCP port. The first route relies on brute-forcing a hash collision between an IPv6 address and the 127.0.0.6 placeholder—requiring up to 2^32 attempts and roughly 1.2 terabytes of traffic over an average of 16 hours. The second path abuses SYN cookies when a server is under heavy load, cutting the search space to 2^29 packets (around 40 gigabytes of traffic), which produced a remote kernel panic against an Ubuntu 24.04 nginx server in 48 minutes during testing. A third, zero-guessing path targets L2TP tunnels bound to wildcard UDP/IPv6 sockets.",
+                    "Patch Status Across Kernel Branches: Following Hyunwoo Kim's initial KASAN report on the SYN cookie vector in November and Niccolini's comprehensive patch covering all three vectors in December, fixes shipped in Linux 7.4, 7.3.11, and 6.18.71. However, at the time of public disclosure, widely deployed long-term support branches—including Linux 6.12, 6.6, and 6.1 used across Debian 12, Debian 13, and enterprise distributions—were still awaiting backports of commit 10d1066aa67c.",
+                    "Immediate Firewall Mitigations for Unpatched Hosts: Until distribution kernel updates arrive and servers can be rebooted, administrators can block default-configuration attacks by dropping inbound ICMPv4 destination-unreachable packets that quote a source packet from 127.0.0.6—a pattern legitimate clients never generate. Operators running L2TP over UDP/IPv6 are also advised to set net.ipv4.ip_no_pmtu_disc = 2 across all network namespaces and containers to neutralize the remaining attack route."
+                ],
+                codeSnippet: "# Upstream Fix Commit & Temporary Sysctl Mitigation\nCommit: 10d1066aa67c (Fixed in Linux 7.4, 7.3.11, 6.18.71)\nsysctl -w net.ipv4.ip_no_pmtu_disc=2",
+                sources: [
+                    { label: "OpenCVE", url: "https://app.opencve.io/insights/confusedtcp" },
+                    { label: "NVD", url: "https://nvd.nist.gov/vuln/detail/cve-2026-157840" },
+                    { label: "Observatorio Blockchain", url: "https://observatorioblockchain.com/en/cybersecurity/confusedtcp-fallo-kernel-linux-cve-2026-157840/" }
+                ],
+                image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-cisa-adds-exploited-nu-validator-code-injection-kev",
+                channel: "Coding with Milan",
+                tag: "Security & Vulnerabilities",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "6 min read",
+                featured: false,
+                title: "CISA Adds Exploited Nu.Validator Code Injection Flaw to KEV Catalog",
+                summary: "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added CVE-2026-161211, a critical 9.8-rated code injection vulnerability in the Nu.Validator HTML checker, to its Known Exploited Vulnerabilities catalog. Active exploitation in the wild prompted an urgent federal remediation deadline of January 1, 2027.",
+                content: [
+                    "Active Exploitation Forces Rapid Federal Mandate: On December 29, CISA added CVE-2026-161211—a critical remote code injection flaw affecting the open-source Nu.Validator (v.Nu) HTML checking engine—to its Known Exploited Vulnerabilities (KEV) catalog after confirming active exploitation in the wild. Assigned a 9.8 Critical CVSS score, the vulnerability affects Nu.Validator versions prior to 26.12.22, including the standalone vnu-jar package used across web publishing pipelines and continuous integration suites. Under Binding Operational Directive 22-01, U.S. federal civilian agencies were ordered to patch or decommission exposed instances by January 1, 2027.",
+                    "How Malicious Schemas Trigger Code Execution: Tracked under CWE-94 (Improper Control of Generation of Code) and CWE-73 (External Control of File Name or Path), the flaw occurs when a hosted validation service or SimpleDocumentValidator instance processes untrusted schema references supplied by remote users. While standalone command-line runs invoked strictly by trusted operators on local files are unaffected, internet-facing validator endpoints that accept external URLs or custom schema locations allow attackers to inject and execute arbitrary Java class payloads on the host server.",
+                    "Real-World Fallout in Web Infrastructure: The addition to CISA's KEV list follows reports in late December that attackers exploited the flaw to breach public HTML validation infrastructure linked to the W3C ecosystem, compromising server environments and exposing user account password hashes. Because Nu.Validator is frequently embedded inside internal documentation portals, CMS pre-publish checks, and developer tooling, security teams often overlook it during routine perimeter inventories.",
+                    "Remediation and Hardening Steps: Maintainers released Nu.Validator version 26.12.22 alongside upstream commits restricting arbitrary schema loading and path resolution. Organizations operating self-hosted v.Nu web services or Java libraries calling SimpleDocumentValidator should upgrade immediately, block outbound network access from validator worker containers, and audit server logs for unauthorized schema fetch requests prior to patching."
+                ],
+                codeSnippet: "# Required Upgrade Target for CVE-2026-161211 (CVSS 9.8)\nNu.Validator (v.Nu / vnu-jar) >= 26.12.22",
+                sources: [
+                    { label: "CISA", url: "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog" },
+                    { label: "NVD", url: "https://nvd.nist.gov/vuln/detail/CVE-2026-161211" },
+                    { label: "StrikeCyber", url: "https://strikecyber.au/radar/cve-2026-161211-validator-nu-validator/" }
+                ],
+                image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-malicious-github-pull-requests-leak-secrets-zizmor-adoption",
+                channel: "Coding with Milan",
+                tag: "Security & Vulnerabilities",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "7 min read",
+                featured: false,
+                title: "Malicious GitHub Pull Requests Leak Secrets Without Merging as Zizmor Adoption Surges",
+                summary: "Attackers are actively exploiting misconfigured GitHub Actions workflows—such as pull_request_target triggers and unpinned actions—to steal cloud tokens and repository secrets from unmerged pull requests. To catch these flaws safely before execution, engineering teams are rapidly adopting Zizmor, an offline static analyzer for CI/CD configurations.",
+                content: [
+                    "How Unmerged Pull Requests Steal Production Secrets: Software supply-chain defenders are warning of sustained exploitation targeting misconfigured GitHub Actions pipelines, where external contributors exfiltrate cloud credentials and repository tokens simply by opening a pull request—without a maintainer ever clicking merge. The classic attack pattern pairs the privileged pull_request_target or workflow_run trigger with an explicit actions/checkout referencing the untrusted fork's head commit. Because pull_request_target executes inside the base repository's security context with full access to secrets and write-scoped tokens, malicious build scripts, package.json post-install hooks, or crafted pull request titles injected into shell run blocks can immediately transmit environment secrets to attacker-controlled servers.",
+                    "Secondary Exposure Through Artifacts and Default Permissions: Beyond direct script injection, security audits throughout 2026 highlighted subtler leakage vectors. By default, actions/checkout persists the active GITHUB_TOKEN inside the local .git/config directory on disk; if a workflow subsequently uploads build logs or debug artifacts, anyone able to download those artifacts can extract the live token. Additionally, repositories created under older GitHub organization defaults often inherit broad write-all permissions whenever a workflow YAML file omits an explicit permissions block—a risk compounded when AI coding agents edit workflow files to force failing builds to pass.",
+                    "Why Static Analysis with Zizmor Is Taking Off: To eliminate these blind spots without executing untrusted YAML pipelines, developers and AppSec teams are flocking to Zizmor, an open-source static analysis tool written in Rust that surpassed 7,000 GitHub stars in late 2026. Unlike dynamic testing harnesses, Zizmor parses workflow files completely offline—38 of its 42 security audits require zero network access or GitHub tokens—and reasons through GitHub's execution model to flag template injections, dangerous triggers, artipacked credential leaks, over-provisioned secrets contexts, and unpinned action tags.",
+                    "Hardening CI/CD Workflows Going Into 2027: Security engineers recommend running Zizmor locally via pre-commit hooks and as a mandatory CI check on every pull request touching .github/workflows across all maintained branches, not just main. Best practices include setting permissions: {} at the top of every workflow, passing untrusted PR metadata through sanitized environment variables rather than inline ${{ }} expressions, disabling persist-credentials unless a step explicitly pushes commits, and pinning third-party actions to immutable commit SHAs."
+                ],
+                codeSnippet: "# Run Zizmor offline static analysis on GitHub Actions workflows\nzizmor --offline .github/workflows/\n\n# Hardened workflow baseline\npermissions: {}",
+                sources: [
+                    { label: "CybeDefend", url: "https://www.cybedefend.com/en/blog/github-actions-security-zizmor" },
+                    { label: "Private Packagist", url: "https://blog.packagist.com/securing-our-github-actions-workflows-with-zizmor/" },
+                    { label: "Systems Hardening", url: "https://www.systemshardening.com/articles/cicd/github-actions-pull-request-target-injection/" }
+                ],
+                image: "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-ruby-4-1-0-ships-production-zjit-lower-memory-post-quantum",
+                channel: "Coding with Milan",
+                tag: "Languages, Runtimes & Frameworks",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "7 min read",
+                featured: false,
+                title: "Ruby 4.1.0 Ships with Production-Ready ZJIT, 16% Lower Memory, and Post-Quantum Crypto",
+                summary: "Continuing its annual Christmas Day release tradition, the Ruby core team shipped Ruby 4.1.0 with a production-ready ZJIT compiler, a 16% reduction in Rails memory consumption, per-Ractor garbage collection, and standard-library post-quantum cryptography support.",
+                content: [
+                    "ZJIT Graduates to Production Status: Released on December 25, Ruby 4.1.0 marks a major compiler milestone by declaring ZJIT—the next-generation just-in-time compiler introduced experimentally in Ruby 4.0 as YJIT's successor—ready for production deployment. Built with Rust 1.85.0 or newer across x86-64 and arm64 architectures on macOS, Linux, and BSD, ZJIT now inlines small methods and passed blocks directly into unified machine-code loops. In official rubybench tests, ZJIT outperforms YJIT on 30 of 49 non-microbenchmark suites while trailing by roughly 1 to 3 percent on large application-like workloads. For Rails teams testing the upgrade, core maintainers recommend setting config.yjit = false and invoking RubyVM::ZJIT.enable inside an initializer so ZJIT avoids compiling one-off boot code.",
+                    "Sharpest Memory Footprint Drop Since Ruby 3.2: Ruby 4.1.0 delivers substantial RAM savings for web workers and containerized deployments, cutting railsbench memory consumption by 16 percent compared to Ruby 4.0 down to 96 MB—the lowest footprint of any Ruby release since 3.2. Those gains stem from storing Ruby's internal bytecode representation more compactly, replacing the default free-list allocator with a bump-pointer allocator, expanding garbage collection slot sizes from 5 to 12 tiers, and shrinking small Hash allocations from 160 bytes down to 64 bytes.",
+                    "Per-Ractor Garbage Collection and Windows YJIT: Parallel execution receives a dramatic throughput boost in Ruby 4.1.0 thanks to independent per-Ractor garbage collection, which lets parallel Ractors reclaim memory without pausing sibling workers unless globally required. In multi-worker JSON parsing benchmarks with 16 workers, Ruby 4.1 Ractors ran 8.6 times faster than Ruby 4.0, and Ractor.new no longer emits an experimental console warning. Windows developers also gain native YJIT support on x64 and arm64 MSVC builds alongside official prebuilt binary packages.",
+                    "Post-Quantum Cryptography and AI-Friendly Debugging: When compiled against OpenSSL 3.5 or later, Ruby 4.1 extends post-quantum cryptography (ML-KEM, ML-DSA, and SLH-DSA) across standard libraries, default gems, and RubyGems package signing, while keeping classical algorithms compatible by default. The release also outfits the built-in rdbg debugger with --batch and --break startup flags tailored specifically for autonomous coding agents, while introducing breaking compatibility changes—including frozen Regexp instances and frozen strings returned by Symbol#to_s—that teams should validate in staging before upgrading."
+                ],
+                codeSnippet: "# Recommended Rails initializer configuration for ZJIT in Ruby 4.1.0\nconfig.yjit = false\nRubyVM::ZJIT.enable",
+                sources: [
+                    { label: "Ruby-Lang.org", url: "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/" },
+                    { label: "MLQ.ai", url: "https://mlq.ai/news/ruby-410-ships-production-zjit-16-lower-memory-and-post-quantum-crypto/" },
+                    { label: "TechProvidence", url: "https://www.techprovidence.com/ruby-4-1-released-memory-zjit-upgrade-checklist/" }
+                ],
+                image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-cpp26-standard-draft-re-finalized-contracts-ballot",
+                channel: "Coding with Milan",
+                tag: "Languages, Runtimes & Frameworks",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "6 min read",
+                featured: false,
+                title: "C++26 Standard Draft Re-Finalized After Historic Contracts Ballot Controversy",
+                summary: "Following an unprecedented national-body ISO ballot rejection earlier in 2026 over disputes surrounding Contracts, the ISO C++ committee has resolved technical objections, adjusted std::execution and reflection rules, and re-finalized the C++26 draft for publication.",
+                content: [
+                    "A First-of-Its-Kind Setback at the Finish Line: The road to C++26 hit an unexpected historical milestone in late 2026 when the Draft International Standard—initially completed in March—failed its ISO national-body ballot. According to ISO WG21 direction group members, no previous C++ standard draft had ever received even a single negative national vote, let alone failed the ballot's dual approval thresholds. In the vote, C++26 secured only 12 of 20 voting-member approvals (60 percent, short of the required two-thirds majority) while drawing 9 negative votes out of 22 casting countries (41 percent, well above the 25 percent rejection cap), with Denmark, Finland, Iran, Italy, Japan, Luxembourg, Romania, Spain, and Sweden voting against.",
+                    "Why Contracts Divided the Committee: Nearly all of the national-body objections centered on Contracts—a long-awaited feature introducing pre, post, and contract_assert specifications into the core language. Critics raised alarms over undefined or surprising runtime behaviors inside contract predicates, side-effect semantics when contract checks are evaluated multiple times or ignored, and whether the design had accumulated sufficient real-world production experience before standardization. Because Contracts were already pulled from C++20 once before, the rejection threatened to delay other flagship C++26 capabilities bundled in the same draft, including static compile-time reflection, the std::execution asynchronous programming model, and contract-backed standard library hardening.",
+                    "Resolving Objections and Re-Finalizing the Draft: Convening at its late-2026 working meeting in Búzios, Brazil, WG21 weighed competing proposals ranging from stripping Contracts entirely to resubmitting the draft unchanged. Ultimately, the committee preserved Contracts while refining disputed edge cases, alongside targeted updates to memory allocation controls in std::execution and reflection behavior across C++ modules and structural types, allowing the revised C++26 draft to be re-finalized for its next ISO approval round.",
+                    "What It Means for C++ Developers in 2027: Compiler toolchains including GCC 16 and Clang have already shipped experimental support for major C++26 draft features, allowing developers to test reflection and contracts today. Still, committee members advise teams adopting pre, post, or contract_assert in production codebases to track final ballot sign-off in early 2027 closely as minor semantic refinements settle into the published ISO/IEC standard."
+                ],
+                codeSnippet: "// C++26 Contract Assertions (pre, post, contract_assert)\nint divide(int a, int b) pre (b != 0) post (r: r * b <= a) {\n    contract_assert(b != 0);\n    return a / b;\n}",
+                sources: [
+                    { label: "InfoQ", url: "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/" },
+                    { label: "AntonioCortes.com", url: "https://antoniocortes.com/en/cpp26-votacion-iso/" }
+                ],
+                image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-server-side-swift-gains-vapor-5-official-mcp-1-0-sdk",
+                channel: "Coding with Milan",
+                tag: "Languages, Runtimes & Frameworks",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "6 min read",
+                featured: false,
+                title: "Server-Side Swift Gains Vapor 5 and Official Model Context Protocol 1.0 SDK",
+                summary: "Server-side Swift closed out December 2026 with two major ecosystem releases: Vapor 5, which uses Swift's noncopyable types to prevent resource leaks at compile time, and version 1.0 of the official Swift SDK for Model Context Protocol (MCP) across Apple platforms and Linux.",
+                content: [
+                    "Vapor 5 Turns Resource Leaks into Compile-Time Errors: The server-side Swift ecosystem reached a major architectural milestone in December with the arrival of Vapor 5. As Vapor maintainer Tim Condon highlighted in Swift's year-end ecosystem update, the framework intentionally waited for modern Swift language primitives—most notably noncopyable types (~Copyable)—to mature before finalizing its 5.0 API surface. By modeling database connections, network sockets, and streaming bodies as noncopyable values with deterministic ownership, Vapor 5 turns classic backend bugs such as forgetting to close a connection or double-freeing a resource into hard compile-time errors rather than subtle production memory leaks. Building on Vapor's earlier adoption of strict Sendable checking—which eliminated data-race crash reports across the framework—Vapor 5 pairs memory safety with zero-cost server performance.",
+                    "Official Swift SDK for MCP Reaches Version 1.0: Arriving alongside Vapor 5 on December 17, the official Swift SDK for Model Context Protocol (MCP) reached version 1.0, achieving 100 percent compliance on the official MCP conformance suite for both clients and servers. Built from the ground up with Swift's strict concurrency checking, actor-isolated Client and Server types, and end-to-end Codable tool schemas, the SDK runs identically across macOS, iOS, iPadOS, visionOS, and Linux—including static Linux binaries deployed behind cloud load balancers.",
+                    "Bridging Local Apple Apps and Cloud AI Agents: For developers building AI-enabled applications, the 1.0 SDK allows a single Swift tool definition to serve both external MCP clients over stdio or HTTP and Apple's on-device LanguageModelSession APIs without raising minimum OS deployment targets. The release also includes opt-in progress-aware timeouts, exponential backoff retries, and a roadmap toward interactive MCP Apps ahead of the March 2027 protocol specification update.",
+                    "Broader Momentum for Backend Swift: Together with new cross-platform packages like mimalloc memory allocator bindings and experimental swift-serialization benchmarks showing 20 to 40 percent faster JSON decoding in Vapor, December's releases underscore Swift's growing maturity as a unified systems language spanning mobile clients, AI agents, and Linux microservices."
+                ],
+                codeSnippet: "// Noncopyable resource ownership in Vapor 5 & Swift\nstruct DatabaseConnection: ~Copyable {\n    consuming func close() { /* deterministic cleanup */ }\n}",
+                sources: [
+                    { label: "Swift.org", url: "https://www.swift.org/blog/whats-new-in-swift-december-2026/" },
+                    { label: "Swift.org MCP SDK", url: "https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/" }
+                ],
+                image: "https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-mit-no-claude-license-sparks-open-source-debate",
+                channel: "Coding with Milan",
+                tag: "AI Tooling & Developer Ecosystem",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "7 min read",
+                featured: false,
+                title: "\"MIT + No Claude\" License Sparks Open-Source Debate Over AI Lab Exclusions",
+                summary: "Ant Group's inclusionAI and Shanghai startup StartLux have adopted MITNC-1.0 (\"MIT + No Claude\"), a modified MIT license barring Anthropic from training on or using their code and model weights. While the repository surged past 25,000 GitHub stars, open-source advocates warn the license violates Open Source Initiative rules and faces untested legal enforceability.",
+                content: [
+                    "A Targeted Backlash Against Anthropic: A fierce licensing controversy erupted across the open-source AI community in late December following the publication of MITNC-1.0—short for \"MIT + No Claude\". Triggered by backlash over Anthropic's December 18 research and access restrictions, the license preserves the permissive language of the standard MIT license for the general public while explicitly excluding Anthropic, its affiliates, contractors, crawlers, and products from training, benchmarking, scraping, or otherwise using the licensed code, model weights, or documentation. Within days, Ant Group's inclusionAI research division applied MITNC-1.0 to its RefineICL-2 tabular data model on Hugging Face, while Shanghai startup StartLux added the exclusion to its StartLux-Prism v1.1 inference repository and podcast platform WavPub blocked Claude crawlers.",
+                    "Viral Adoption and Rapid Iteration to MITNC-1.1: The MITNC repository quickly amassed more than 25,000 GitHub stars as developers debated how open-source contributors can prevent proprietary frontier labs from ingesting community code without reciprocal openness. Recognizing that naming a single company invited narrow legal workarounds and political friction, the license authors rapidly published MITNC-1.1, replacing explicit references to Anthropic with a behavioral rule excluding any AI lab that restricts public research access or gates frontier models behind select partner tiers, with rights restored 30 days after such practices cease.",
+                    "Why Open-Source Advocates Say It Isn't Truly Open Source: Despite its \"MIT\" branding, licensing experts and open-source attorneys emphasize that neither MITNC-1.0 nor MITNC-1.1 qualifies as open source under the Open Source Initiative's (OSI) Open Source Definition, which strictly forbids discriminating against any person, company, or field of endeavor. Instead, legal analysts classify MITNC as a \"source-available\" license—meaning corporate compliance teams and Linux distributions that enforce strict OSI-approved dependency lists may be forced to strip out or avoid MITNC-licensed packages.",
+                    "Untested Enforceability and Supply-Chain Friction: Beyond OSI classification, intellectual property lawyers note that MITNC's viral clauses—which attempt to propagate the Anthropic ban downstream into trained model weights and derived datasets—have never been tested in court. Meanwhile, enterprise engineering leads are auditing repositories for MITNC license files to determine whether developers using Claude Code or Anthropic APIs risk accidental breach of license terms when indexing local codebases."
+                ],
+                sources: [
+                    { label: "ThinkReview", url: "https://thinkreview.dev/blog/what-is-the-no-claude-license" },
+                    { label: "Goremy.ai", url: "https://goremy.ai/blog/articles/chinese-firms-block-anthropic-claude-licenses" },
+                    { label: "ShiftDelete", url: "https://shiftdelete.net/en/mitnc-license-no-claude-anthropic-excluded-developers" }
+                ],
+                image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-vibe-coding-startups-consolidate-shut-down-year-end",
+                channel: "Coding with Milan",
+                tag: "AI Tooling & Developer Ecosystem",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "6 min read",
+                featured: false,
+                title: "Vibe-Coding Startups Consolidate and Shut Down at Year-End as Frontier Labs Absorb Workflows",
+                summary: "A wave of year-end closures has swept through early AI app-building and \"vibe-coding\" startups, led by Rocket shutting down on December 31 and Anything discontinuing its $100 million-valued AI app builder as foundation model providers fold native app generation directly into their core products.",
+                content: [
+                    "A Sobering December for AI App Builders: The closing weeks of 2026 brought a sharp reality check for standalone \"vibe-coding\" startups—platforms built to let non-technical users generate full-stack web and mobile applications from natural-language prompts. On December 31, AI app-building service Rocket officially shut down after halting new builds earlier in the month, joining fellow vibe-coding startup Anything, which announced in December that it would discontinue both its flagship AI app builder and its Skydive agent platform. Anything's closure came barely a year after the company raised $11 million at a $100 million valuation and spent $2 million acquiring the Anything.com domain, with hosted user apps scheduled to go offline on January 4, 2027.",
+                    "Squeezed Between Foundation Models and Capital Costs: Industry analysts point to two converging pressures behind the year-end shakeout: razor-thin gross margins on inference-heavy code generation and relentless feature absorption by frontier AI labs. Throughout 2026, OpenAI, Anthropic, and Google embedded native interactive canvases, multi-file repository builders, and one-click deployment workflows directly into ChatGPT, Claude Code, and Gemini—undercutting thin wrapper startups that lacked proprietary models or deep enterprise distribution. Even OpenAI pruned its own overlapping tools in late November, shutting down its standalone Agent Builder and Evals products in favor of its unified Agents SDK and ChatGPT Workspace Agents.",
+                    "Funding Pullbacks and Operational Fragility: Venture capital appetite for standalone prompt-to-app platforms cooled dramatically in the second half of 2026 as customer acquisition costs surged and user churn remained high once initial prototypes hit production complexity limits. In Rocket's case, the company ran out of runway after investors backed out of a planned funding round following a serious medical emergency experienced by co-founder and CEO Vishal Virani.",
+                    "Lessons for Builders Entering 2027: For thousands of solo founders and agencies scrambling to export source code archives, databases, and custom domains before hosting cutoffs, the closures highlight the risk of building production businesses atop proprietary, closed-hosting AI wrappers. Heading into 2027, surviving developer tools are increasingly differentiating through open code ownership, local-first Git workflows, and deep enterprise governance rather than one-shot prompt magic."
+                ],
+                sources: [
+                    { label: "TechCrunch", url: "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didn-t-make-it/" },
+                    { label: "Totalum", url: "https://www.totalum.app/blog/anything-ai-app-builder-shutdown-2026" }
+                ],
+                image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: "cwm-ai-agents-initiate-over-40-percent-github-pull-requests",
+                channel: "Coding with Milan",
+                tag: "AI Tooling & Developer Ecosystem",
+                date: PREVIOUS_DATE,
+                isToday: false,
+                author: AUTHOR_NAME,
+                readTime: "7 min read",
+                featured: false,
+                title: "AI Agents Initiate Over 40% of GitHub Pull Requests Amid Maintainer \"Slop\" Pushback",
+                summary: "GitHub's year-end data shows AI coding agents now initiate more than 40% of all pull requests—up from 17% in March—while a Linux Foundation study reveals that 59% of open-source maintainers face surging contribution volume, estimating that 25% of incoming PRs are low-quality AI \"slop\".",
+                content: [
+                    "Agentic Pull Requests More Than Double in Six Months: Autonomous coding agents crossed from experimental sidekick to mainstream software author in 2026. According to GitHub's Octoverse 2026 telemetry, AI coding agents initiated more than 40 percent of all pull requests on the platform by September—more than doubling from 17 percent in March and accounting for 110 million agent-started pull requests in a single month. Adoption has been highest in strongly typed ecosystems where compilers and type checkers provide immediate feedback loops to self-correcting agents, with detected AI involvement reaching 44.1 percent of merged pull requests in TypeScript, 41.1 percent in Python, and 40.4 percent in Rust, compared to 21.2 percent in Java.",
+                    "The Reviewer Bottleneck and the \"AI Slop\" Wave: While generating code has become virtually instantaneous, human code review has emerged as open-source software's sharpest bottleneck. In a comprehensive Linux Foundation Research survey published in October, 59 percent of open-source maintainers reported a significant surge in incoming contribution volume, estimating that roughly one in four pull requests—25 percent across all surveyed projects—consists of low-quality, superficial, or hallucinated \"AI slop\". Larger, high-profile repositories bear the heaviest burden, forced to triage plausible-looking diffs that pass basic unit tests while subtly breaking architectural conventions or introducing security regressions.",
+                    "GitHub Rolls Out Maintainer Throttles and PR Caps: To prevent volunteer maintainers from burning out under automated PR floods, GitHub introduced a suite of defensive queue controls throughout 2026. Maintainers can now cap the maximum number of concurrent open pull requests allowed from external contributors without write access, forcing additional submissions to wait until earlier PRs are reviewed or closed, while whitelisting trusted community contributors on bypass lists.",
+                    "Adapting Open-Source Norms for 2027: Despite the friction, the Linux Foundation survey found that developers who use AI responsibly cut coding time roughly in half and reduce initial review turnaround by over 40 percent—demonstrated by projects like curl, where strict triage rules helped transition the project from drowning in bogus AI bug reports in 2025 to receiving high-signal AI-assisted security disclosures in 2026. Going into 2027, repositories are increasingly adopting explicit AGENTS.md policy files, mandatory automated static analysis gates, and contribution throttles to keep human judgment at the center of software maintenance."
+                ],
+                sources: [
+                    { label: "Linux Foundation", url: "https://www.linuxfoundation.org/press/new-lf-research-survey-shows-generative-ai-cuts-open-source-coding-time-in-half-but-25-of-incoming-pull-requests-are-considered-ai-slop" },
+                    { label: "AI Eating The World", url: "https://www.aieatingtheworld.com/articles/ai-coding-agents-github-octoverse-2026" },
+                    { label: "CodeRabbit", url: "https://www.coderabbit.ai/blog/github-gives-maintainers-a-throttle-for-the-ai-pull-request" },
+                    { label: "Help Net Security", url: "https://www.helpnetsecurity.com/2026/10/26/linux-foundation-open-source-ai-slop/" }
+                ],
+                image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1000&q=80"
+            }
+        ];
+
+        let currentCategory = 'all';
+        let searchQuery = '';
+        let bookmarks = [];
+
+        function updateCounters() {
+            const total = articles.length;
+            const codingCount = articles.filter(a => a.channel === 'Coding with Milan').length;
+            const techTodayCount = articles.filter(a => a.channel === 'TodayTech').length;
+
+            document.querySelectorAll('.total-article-count').forEach(el => el.textContent = total);
+            document.querySelectorAll('.coding-article-count').forEach(el => el.textContent = codingCount);
+            document.querySelectorAll('.techtoday-article-count').forEach(el => el.textContent = techTodayCount);
+            
+            const countNum = document.getElementById('countNum');
+            if (countNum) countNum.textContent = total;
+        }
+
+        function handleSearch(isMobile = false) {
+            const input = document.getElementById(isMobile ? 'mobileSearchInput' : 'searchInput');
+            searchQuery = input.value.toLowerCase().trim();
+            renderNewsGrid();
+        }
+
+        function getFilteredArticles() {
+            return articles.filter(article => {
+                const matchesCategory = currentCategory === 'all' || article.channel === currentCategory;
+                const matchesSearch = !searchQuery || 
+                    article.title.toLowerCase().includes(searchQuery) || 
+                    article.summary.toLowerCase().includes(searchQuery) ||
+                    article.tag.toLowerCase().includes(searchQuery) ||
+                    article.content.some(p => p.toLowerCase().includes(searchQuery));
+                return matchesCategory && matchesSearch;
+            });
+        }
+
+        function renderFeaturedHero() {
+            const container = document.getElementById('featuredHeroContainer');
+            if (!container) return;
+
+            const filtered = getFilteredArticles();
+            const countNum = document.getElementById('countNum');
+            if (countNum) countNum.textContent = filtered.length;
+
+            if (filtered.length === 0) {
+                container.innerHTML = '';
+                document.getElementById('emptyState').classList.remove('hidden');
+                return;
+            } else {
+                document.getElementById('emptyState').classList.add('hidden');
+            }
+
+            const mainStory = filtered.find(a => a.featured) || filtered[0];
+            const sideStories = filtered.filter(a => a.id !== mainStory.id).slice(0, 3);
+
+            container.innerHTML = `
+                <!-- Main Featured Story Left -->
+                <div class="lg:col-span-7 bg-white dark:bg-darkCard rounded-3xl border border-gray-200 dark:border-darkBorder shadow-md overflow-hidden flex flex-col justify-between media-shadow-hover">
+                    <div>
+                        <div class="relative h-64 sm:h-80 overflow-hidden bg-slate-900">
+                            <img src="${mainStory.image}" alt="${mainStory.title}" class="w-full h-full object-cover opacity-90 transform hover:scale-105 transition duration-500" onerror="this.src='https://placehold.co/900x500/090D16/FFCC00?text=MilanMediaChannels'">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent"></div>
+                            <div class="absolute top-4 left-4 flex flex-wrap items-center gap-2">
+                                ${mainStory.isToday ? `<span class="bg-amber-400 text-slate-950 text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-wider shadow-lg">Top Story Today &bull; ${mainStory.date}</span>` : `<span class="bg-brandGreen text-white text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-wider shadow-lg">Featured Story</span>`}
+                                <span class="bg-slate-900/80 backdrop-blur-md text-brandYellow text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider border border-slate-700">
+                                    ${mainStory.channel}
+                                </span>
+                            </div>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <div class="text-[11px] font-bold text-slate-300 mb-1 flex items-center gap-2">
+                                    <span>${mainStory.tag}</span> &bull; <span class="${mainStory.isToday ? 'text-brandYellow font-extrabold' : ''}">${mainStory.date}</span>
+                                </div>
+                                <h2 onclick="openArticleModal('${mainStory.id}')" class="text-xl sm:text-2xl font-black text-white leading-tight cursor-pointer hover:text-brandYellow transition line-clamp-2">
+                                    ${mainStory.title}
+                                </h2>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-gray-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed line-clamp-3">
+                                ${mainStory.summary}
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 py-4 bg-gray-50 dark:bg-slate-900/60 border-t border-gray-200 dark:border-slate-800 flex items-center justify-between">
+                        <button onclick="openArticleModal('${mainStory.id}')" class="bg-slate-900 dark:bg-brandGreen hover:opacity-90 text-white font-bold text-xs px-4 py-2 rounded-xl transition flex items-center gap-2">
+                            Read Full Breakdown <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                        <button onclick="toggleBookmark('${mainStory.id}')" class="text-xs font-bold text-gray-500 dark:text-slate-400 hover:text-brandYellow transition flex items-center gap-1.5">
+                            <i class="fa-solid fa-bookmark ${bookmarks.includes(mainStory.id) ? 'text-brandYellow' : ''}"></i>
+                            ${bookmarks.includes(mainStory.id) ? 'Saved' : 'Save Story'}
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Column Top Stories -->
+                <div class="lg:col-span-5 flex flex-col justify-between space-y-4">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-black uppercase tracking-wider text-slate-500 dark:text-slate-400 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-brandGreen"></span> Today's Top Highlights
+                        </span>
+                        <span class="text-[11px] font-bold text-brandGreen">${TODAY_DATE}</span>
+                    </div>
+                    ${sideStories.map(story => {
+                        const isCoding = story.channel === 'Coding with Milan';
+                        return `
+                            <div class="bg-white dark:bg-darkCard rounded-2xl p-4 border ${story.isToday ? 'border-brandYellow/70 dark:border-brandYellow/60' : 'border-gray-200 dark:border-darkBorder'} shadow-sm media-shadow-hover flex flex-col justify-between">
+                                <div>
+                                    <div class="flex items-center justify-between gap-2 mb-1.5">
+                                        <div class="flex items-center gap-1.5">
+                                            <span class="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded ${isCoding ? 'bg-emerald-500/15 text-brandGreen' : 'bg-amber-500/15 text-brandYellowDark dark:text-brandYellow'}">
+                                                ${story.channel}
+                                            </span>
+                                            ${story.isToday ? `<span class="text-[9px] font-black uppercase px-2 py-0.5 rounded bg-brandYellow text-slate-950">NEW TODAY</span>` : ''}
+                                        </div>
+                                        <span class="text-[11px] ${story.isToday ? 'font-bold text-brandGreen dark:text-brandYellow' : 'text-gray-400'}">${story.date}</span>
+                                    </div>
+                                    <h3 onclick="openArticleModal('${story.id}')" class="text-sm font-extrabold text-slate-900 dark:text-white leading-snug cursor-pointer hover:text-brandGreen transition line-clamp-2 mb-1.5">
+                                        ${story.title}
+                                    </h3>
+                                    <p class="text-xs text-gray-500 dark:text-slate-400 line-clamp-2">
+                                        ${story.summary}
+                                    </p>
+                                </div>
+                                <div class="mt-3 pt-2 border-t border-gray-100 dark:border-slate-800/80 flex items-center justify-between text-[11px]">
+                                    <span class="font-semibold text-slate-600 dark:text-slate-300">By ${story.author} &bull; ${story.readTime}</span>
+                                    <button onclick="openArticleModal('${story.id}')" class="font-bold text-brandGreen hover:underline">
+                                        Read &rarr;
+                                    </button>
+                                </div>
+                            </div>
+                        `;
+                    }).join('')}
+                </div>
+            `;
+        }
+
+        function renderNewsGrid() {
+            renderFeaturedHero();
+            const grid = document.getElementById('newsGrid');
+            if (!grid) return;
+
+            const filtered = getFilteredArticles();
+            const mainStory = filtered.find(a => a.featured) || filtered[0];
+            const sideStoryIds = new Set(filtered.filter(a => a.id !== mainStory?.id).slice(0, 3).map(s => s.id));
+            const remainingStories = filtered.filter(a => a.id !== mainStory?.id && !sideStoryIds.has(a.id));
+
+            if (remainingStories.length === 0) {
+                grid.innerHTML = '';
+                return;
+            }
+
+            grid.innerHTML = remainingStories.map(article => {
+                const isCoding = article.channel === 'Coding with Milan';
+                return `
+                    <article class="bg-white dark:bg-darkCard rounded-3xl border border-gray-200 dark:border-darkBorder overflow-hidden shadow-sm media-shadow-hover flex flex-col justify-between">
+                        <div>
+                            <div class="relative h-48 overflow-hidden bg-slate-900">
+                                <img src="${article.image}" alt="${article.title}" class="w-full h-full object-cover hover:scale-105 transition duration-500" onerror="this.src='https://placehold.co/600x400/090D16/FFCC00?text=MilanMediaChannels'">
+                                <div class="absolute top-3 left-3 flex items-center gap-1.5">
+                                    <span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-md shadow-md ${isCoding ? 'bg-brandGreen text-white' : 'bg-brandYellow text-slate-950'}">
+                                        ${article.channel}
+                                    </span>
+                                    ${article.isToday ? `<span class="text-[9px] font-black uppercase tracking-wider px-2 py-1 rounded-md shadow-md bg-slate-950 text-brandYellow border border-brandYellow/40">TODAY</span>` : ''}
+                                </div>
+                            </div>
+                            <div class="p-5">
+                                <div class="flex items-center justify-between text-[11px] text-gray-400 mb-2 font-medium">
+                                    <span>${article.tag}</span>
+                                    <span>${article.readTime}</span>
+                                </div>
+                                <h3 onclick="openArticleModal('${article.id}')" class="text-base font-extrabold text-slate-900 dark:text-white leading-snug cursor-pointer hover:text-brandGreen transition line-clamp-2 mb-2">
+                                    ${article.title}
+                                </h3>
+                                <p class="text-xs text-gray-600 dark:text-slate-300 line-clamp-3 leading-relaxed">
+                                    ${article.summary}
+                                </p>
+                            </div>
+                        </div>
+                        <div class="px-5 py-3.5 bg-gray-50 dark:bg-slate-900/50 border-t border-gray-100 dark:border-slate-800 flex items-center justify-between">
+                            <div class="text-[11px] font-bold text-slate-700 dark:text-slate-300">
+                                By ${article.author} <span class="${article.isToday ? 'text-brandGreen font-bold' : 'text-gray-400 font-normal'}">&bull; ${article.date}</span>
+                            </div>
+                            <button onclick="openArticleModal('${article.id}')" class="text-xs font-extrabold text-brandGreen hover:underline flex items-center gap-1">
+                                Read <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                            </button>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        function filterCategory(category) {
+            currentCategory = category;
+            
+            document.querySelectorAll('.cat-pill').forEach(btn => {
+                if (btn.textContent.includes(category) || (category === 'all' && btn.textContent.includes('All Stories'))) {
+                    btn.className = 'cat-pill active-pill px-4 py-1.5 rounded-full text-xs font-bold transition-all bg-slate-900 dark:bg-white text-white dark:text-slate-900';
+                } else {
+                    btn.className = 'cat-pill px-4 py-1.5 rounded-full text-xs font-bold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-gray-200 dark:border-slate-700 hover:border-brandGreen transition-all';
+                }
+            });
+
+            renderNewsGrid();
+        }
+
+        function formatParagraph(text) {
+            const colonIndex = text.indexOf(': ');
+            if (colonIndex > 0 && colonIndex < 85) {
+                const heading = text.slice(0, colonIndex + 1);
+                const rest = text.slice(colonIndex + 2);
+                return `<p><strong class="text-slate-900 dark:text-white font-extrabold">${heading}</strong> ${rest}</p>`;
+            }
+            return `<p>${text}</p>`;
+        }
+
+        function openArticleModal(id) {
+            const article = articles.find(a => a.id === id);
+            if (!article) return;
+
+            const isCoding = article.channel === 'Coding with Milan';
+            const modalContent = document.getElementById('modalContent');
+            
+            modalContent.innerHTML = `
+                <div class="relative h-72 sm:h-96 bg-slate-950 overflow-hidden">
+                    <img src="${article.image}" alt="${article.title}" class="w-full h-full object-cover opacity-85">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent"></div>
+                    <button onclick="closeArticleModal()" class="absolute top-4 right-4 bg-slate-900/80 hover:bg-slate-900 text-white w-10 h-10 rounded-full flex items-center justify-center text-lg backdrop-blur-md transition shadow-lg">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <div class="flex flex-wrap items-center gap-2 mb-2">
+                            <span class="text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full ${isCoding ? 'bg-brandGreen text-white' : 'bg-brandYellow text-slate-950'}">
+                                ${article.channel}
+                            </span>
+                            ${article.isToday ? `<span class="text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full bg-amber-400 text-slate-950">Posted Today &bull; ${article.date}</span>` : ''}
+                            <span class="text-xs font-bold text-slate-300 bg-slate-900/70 px-3 py-1 rounded-full backdrop-blur-md">
+                                ${article.tag}
+                            </span>
+                        </div>
+                        <h2 class="text-xl sm:text-3xl font-black text-white leading-tight">
+                            ${article.title}
+                        </h2>
+                    </div>
+                </div>
+                <div class="p-6 sm:p-8">
+                    <div class="flex flex-wrap items-center gap-2 text-xs text-gray-500 dark:text-slate-400 pb-5 mb-6 border-b border-gray-200 dark:border-slate-800">
+                        <span>By <strong class="text-slate-900 dark:text-white">${article.author}</strong></span>
+                        <span>&bull;</span>
+                        <span class="${article.isToday ? 'text-brandGreen dark:text-brandYellow font-bold' : ''}">${article.date}</span>
+                        <span>&bull;</span>
+                        <span>${article.readTime}</span>
+                    </div>
+                    <div class="space-y-4 text-sm sm:text-base text-gray-700 dark:text-slate-300 leading-relaxed">
+                        ${article.content.map(p => formatParagraph(p)).join('')}
+                    </div>
+                    ${article.codeSnippet ? `
+                        <div class="mt-6 bg-slate-950 text-emerald-400 font-mono text-xs p-4 rounded-2xl border border-slate-800 overflow-x-auto">
+                            <div class="text-[10px] uppercase tracking-wider text-slate-400 mb-1.5">// Developer Reference / Technical Note</div>
+                            <pre class="whitespace-pre-wrap">${article.codeSnippet}</pre>
+                        </div>
+                    ` : ''}
+                    ${article.sources && article.sources.length ? `
+                        <div class="mt-6 pt-4 border-t border-gray-200 dark:border-slate-800">
+                            <div class="text-[10px] font-black uppercase tracking-wider text-gray-400 mb-2">Referenced Coverage</div>
+                            <div class="flex flex-wrap gap-2">
+                                ${article.sources.map(src => `
+                                    <a href="${src.url}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold px-3 py-1.5 rounded-lg bg-gray-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:text-brandGreen transition inline-flex items-center gap-1.5">
+                                        <span>${src.label}</span>
+                                        <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+                                    </a>
+                                `).join('')}
+                            </div>
+                        </div>
+                    ` : ''}
+                    <div class="mt-8 pt-4 border-t border-gray-200 dark:border-slate-800 flex items-center justify-between">
+                        <button onclick="toggleBookmark('${article.id}'); openArticleModal('${article.id}');" class="px-4 py-2 rounded-xl bg-gray-100 dark:bg-slate-800 text-xs font-bold text-slate-800 dark:text-slate-200 hover:text-brandYellow transition flex items-center gap-2">
+                            <i class="fa-solid fa-bookmark ${bookmarks.includes(article.id) ? 'text-brandYellow' : ''}"></i>
+                            ${bookmarks.includes(article.id) ? 'Saved in Reading List' : 'Save to Reading List'}
+                        </button>
+                        <button onclick="closeArticleModal()" class="px-5 py-2 rounded-xl bg-brandGreen hover:bg-emerald-700 text-white text-xs font-bold transition">
+                            Done Reading
+                        </button>
+                    </div>
+                </div>
+            `;
+
+            const modal = document.getElementById('articleModal');
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeArticleModal() {
+            document.getElementById('articleModal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        function toggleBookmark(id) {
+            const idx = bookmarks.indexOf(id);
+            if (idx === -1) {
+                bookmarks.push(id);
+                showToast('Story added to your Saved Reading List');
+            } else {
+                bookmarks.splice(idx, 1);
+                showToast('Story removed from Reading List');
+            }
+            document.getElementById('bookmarkBadge').textContent = bookmarks.length;
+            renderBookmarks();
+            renderNewsGrid();
+        }
+
+        function renderBookmarks() {
+            const list = document.getElementById('bookmarkList');
+            if (bookmarks.length === 0) {
+                list.innerHTML = `
+                    <div class="text-center py-12 text-gray-400 text-xs">
+                        <i class="fa-regular fa-bookmark text-2xl mb-2 block"></i>
+                        No saved articles yet. Click the bookmark icon on any story to save it here.
+                    </div>
+                `;
+                return;
+            }
+
+            list.innerHTML = bookmarks.map(id => {
+                const item = articles.find(a => a.id === id);
+                if (!item) return '';
+                return `
+                    <div class="p-3.5 rounded-xl bg-gray-50 dark:bg-slate-900 border border-gray-200 dark:border-slate-800">
+                        <div class="flex items-center justify-between text-[10px] font-bold text-brandGreen mb-1">
+                            <span>${item.channel} &bull; ${item.date}</span>
+                            <button onclick="toggleBookmark('${item.id}')" class="text-gray-400 hover:text-red-400">Remove</button>
+                        </div>
+                        <h4 onclick="openArticleModal('${item.id}'); toggleBookmarkDrawer();" class="text-xs font-extrabold text-slate-900 dark:text-white cursor-pointer hover:text-brandGreen">
+                            ${item.title}
+                        </h4>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function toggleBookmarkDrawer() {
+            const drawer = document.getElementById('bookmarkDrawer');
+            drawer.classList.toggle('translate-x-full');
+        }
+
+        function toggleDarkMode() {
+            document.documentElement.classList.toggle('dark');
+        }
+
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMessage').textContent = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 2600);
+        }
+
+        document.getElementById('articleModal').addEventListener('click', (e) => {
+            if (e.target.id === 'articleModal') closeArticleModal();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeArticleModal();
+            }
+        });
+
+        // Initialize Page
+        updateCounters();
+        renderBookmarks();
+        renderNewsGrid();
+    </script>
+</body>
+</html>
